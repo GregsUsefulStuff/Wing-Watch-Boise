@@ -94,5 +94,13 @@
  "birds:zonotrichia querula": {
   "first_flagged": "2026-11-26",
   "last_seen": "2026-11-28"
+ },
+ "birds:spizelloides arborea": {
+  "first_flagged": "2026-11-28",
+  "last_seen": "2026-11-28"
+ },
+ "birds:actitis macularius": {
+  "first_flagged": "2026-11-28",
+  "last_seen": "2026-11-28"
  }
 }
