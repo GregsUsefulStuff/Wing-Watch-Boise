@@ -1,75 +1,75 @@
 {
  "birds:cairina moschata": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:mareca penelope": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:cyanocitta cristata": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:sphyrapicus nuchalis": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:dryocopus pileatus": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:haemorhous purpureus": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:buteo lineatus": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:selasphorus platycercus": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:antigone canadensis": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:strix varia": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:passerina amoena": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:aythya affinis": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:aechmophorus occidentalis": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:anas acuta": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:zonotrichia atricapilla": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:cardellina pusilla": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:haemorhous cassinii": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:passerculus sandwichensis": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:dumetella carolinensis": {
   "first_flagged": "2026-11-25",
@@ -89,18 +89,22 @@
  },
  "birds:colaptes auratus": {
   "first_flagged": "2026-11-26",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:zonotrichia querula": {
   "first_flagged": "2026-11-26",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:spizelloides arborea": {
   "first_flagged": "2026-11-28",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
  },
  "birds:actitis macularius": {
   "first_flagged": "2026-11-28",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-29"
+ },
+ "birds:junco hyemalis": {
+  "first_flagged": "2026-11-29",
+  "last_seen": "2026-11-29"
  }
 }
