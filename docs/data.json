@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-11-29T12:10:54+00:00",
+ "generated": "2026-11-29T22:11:44+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,7 +25,7 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 51,
+   "recent_species_total": 52,
    "items": [
     {
      "taxon_id": 7120,
@@ -94,8 +94,8 @@
     },
     {
      "taxon_id": null,
-     "sci": "Actitis macularius",
-     "common": "Spotted Sandpiper",
+     "sci": "Haemorhous purpureus",
+     "common": "Purple Finch",
      "flags": [
       "notable"
      ],
@@ -105,48 +105,247 @@
       "ebird"
      ],
      "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46532647/medium.jpg",
-      "attribution": "(c) Jason Headley, some rights reserved (CC BY-NC), uploaded by Jason Headley",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249715786/medium.jpeg",
+      "attribution": "(c) Tom Murray, some rights reserved (CC BY-NC), uploaded by Tom Murray",
       "license": "cc-by-nc"
      },
      "sightings": [
       {
        "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 15:09",
-       "place": "Intermountain Bird Observatory Diane Moore Nature Center",
-       "lat": 43.5427738,
-       "lng": -116.0973144,
+       "date": "2026-11-29",
+       "time": "2026-11-29 11:01",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
        "count": 1,
-       "url": "https://ebird.org/checklist/S413867273",
+       "url": "https://ebird.org/checklist/S414061826",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-29",
+       "time": "2026-11-29 10:50",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414069429",
        "quality": "unreviewed"
       },
       {
        "source": "ebird",
        "date": "2026-11-28",
-       "time": "2026-11-28 10:02",
-       "place": "Intermountain Bird Observatory Diane Moore Nature Center",
-       "lat": 43.5427738,
-       "lng": -116.0973144,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413761550",
+       "time": "2026-11-28 14:12",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S413859316",
        "quality": "unreviewed"
       },
       {
        "source": "ebird",
        "date": "2026-11-28",
-       "time": "2026-11-28 10:02",
-       "place": "Intermountain Bird Observatory Diane Moore Nature Center",
-       "lat": 43.5427738,
-       "lng": -116.0973144,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413761548",
+       "time": "2026-11-28 14:12",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S413859316",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-28",
+       "time": "2026-11-28 14:12",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S413859316",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-28",
+       "time": "2026-11-28 14:12",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S413862624",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-28",
+       "time": "2026-11-28 14:12",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S413862624",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-28",
+       "time": "2026-11-28 14:12",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S413862624",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-28",
+       "time": "2026-11-28 12:46",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S413795173",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-28",
+       "time": "2026-11-28 12:46",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S413795173",
        "quality": "unreviewed"
       }
      ],
-     "code": "sposan",
-     "latest": "2026-11-28",
-     "first_flagged": "2026-11-28"
+     "code": "purfin",
+     "latest": "2026-11-29",
+     "first_flagged": "2026-11-25"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Haemorhous cassinii",
+     "common": "Cassin's Finch",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/225768/medium.jpg",
+      "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-11-29",
+       "time": "2026-11-29 09:33",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414091913",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-29",
+       "time": "2026-11-29 09:33",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414091913",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-27",
+       "time": "2026-11-27 13:51",
+       "place": "2991 N Leisure Dr, Boise US-ID 43.63194, -116.25834",
+       "lat": 43.631939,
+       "lng": -116.258337,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S413584968",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-17",
+       "time": "2026-11-17 08:00",
+       "place": "Clear Creek Drive (Boise home)",
+       "lat": 43.5909832,
+       "lng": -116.3173896,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S411209861",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-17",
+       "time": "2026-11-17 08:00",
+       "place": "Clear Creek Drive (Boise home)",
+       "lat": 43.5909832,
+       "lng": -116.3173896,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S411209861",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-17",
+       "time": "2026-11-17 08:00",
+       "place": "Clear Creek Drive (Boise home)",
+       "lat": 43.5909832,
+       "lng": -116.3173896,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S411209861",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-16",
+       "time": "2026-11-16 10:52",
+       "place": "6324 W Randolph Dr, Boise US-ID 43.59484, -116.26071",
+       "lat": 43.59484,
+       "lng": -116.260708,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S411015592",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-16",
+       "time": "2026-11-16 10:52",
+       "place": "6324 W Randolph Dr, Boise US-ID 43.59484, -116.26071",
+       "lat": 43.59484,
+       "lng": -116.260708,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S411015592",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-16",
+       "time": "2026-11-16 10:52",
+       "place": "6324 W Randolph Dr, Boise US-ID 43.59484, -116.26071",
+       "lat": 43.59484,
+       "lng": -116.260708,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S411015592",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "casfin",
+     "latest": "2026-11-29",
+     "first_flagged": "2026-11-25"
     },
     {
      "taxon_id": null,
@@ -166,6 +365,28 @@
       "license": "cc-by-sa"
      },
      "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-11-29",
+       "time": "2026-11-29 09:05",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414040265",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-29",
+       "time": "2026-11-29 09:05",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414040265",
+       "quality": "unreviewed"
+      },
       {
        "source": "ebird",
        "date": "2026-11-28",
@@ -245,13 +466,13 @@
       }
      ],
      "code": "pilwoo",
-     "latest": "2026-11-28",
+     "latest": "2026-11-29",
      "first_flagged": "2026-11-25"
     },
     {
      "taxon_id": null,
-     "sci": "Haemorhous purpureus",
-     "common": "Purple Finch",
+     "sci": "Cyanocitta cristata",
+     "common": "Blue Jay",
      "flags": [
       "notable"
      ],
@@ -261,125 +482,181 @@
       "ebird"
      ],
      "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249715786/medium.jpeg",
-      "attribution": "(c) Tom Murray, some rights reserved (CC BY-NC), uploaded by Tom Murray",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530721418/medium.jpg",
+      "attribution": "(c) Judy Gallagher, some rights reserved (CC BY)",
+      "license": "cc-by"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-11-29",
+       "time": "2026-11-29 09:05",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414040265",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-28",
+       "time": "2026-11-28 11:56",
+       "place": "Morningwind Neighborhood, Boise, Idaho, US (43.566, -116.161)",
+       "lat": 43.5657729,
+       "lng": -116.1611349,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S413770556",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-28",
+       "time": "2026-11-28 07:38",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S413721452",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-27",
+       "time": "2026-11-27 11:58",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S413556513",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-26",
+       "time": "2026-11-26 11:32",
+       "place": "2405 S Royal Meadows Dr, Nampa US-ID 43.54553, -116.52524",
+       "lat": 43.545532,
+       "lng": -116.525241,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S413309574",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-26",
+       "time": "2026-11-26 10:59",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S413302252",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-26",
+       "time": "2026-11-26 08:10",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S413298433",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-25",
+       "time": "2026-11-25 12:24",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S413118887",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-24",
+       "time": "2026-11-24 08:13",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S412941509",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-23",
+       "time": "2026-11-23 13:29",
+       "place": "Norfolk Way, Boise US-ID 43.56893, -116.15869",
+       "lat": 43.56893,
+       "lng": -116.158687,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S412724181",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "blujay",
+     "latest": "2026-11-29",
+     "first_flagged": "2026-11-25"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Actitis macularius",
+     "common": "Spotted Sandpiper",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46532647/medium.jpg",
+      "attribution": "(c) Jason Headley, some rights reserved (CC BY-NC), uploaded by Jason Headley",
       "license": "cc-by-nc"
      },
      "sightings": [
       {
        "source": "ebird",
        "date": "2026-11-28",
-       "time": "2026-11-28 14:12",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413862624",
+       "time": "2026-11-28 15:09",
+       "place": "Intermountain Bird Observatory Diane Moore Nature Center",
+       "lat": 43.5427738,
+       "lng": -116.0973144,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S413867273",
        "quality": "unreviewed"
       },
       {
        "source": "ebird",
        "date": "2026-11-28",
-       "time": "2026-11-28 14:12",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413862624",
+       "time": "2026-11-28 10:02",
+       "place": "Intermountain Bird Observatory Diane Moore Nature Center",
+       "lat": 43.5427738,
+       "lng": -116.0973144,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S413761550",
        "quality": "unreviewed"
       },
       {
        "source": "ebird",
        "date": "2026-11-28",
-       "time": "2026-11-28 14:12",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413862624",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 14:12",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413859316",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 14:12",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413859316",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 14:12",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413859316",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 12:46",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413795173",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 12:46",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413795173",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 12:46",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413795173",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 12:19",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413795027",
+       "time": "2026-11-28 10:02",
+       "place": "Intermountain Bird Observatory Diane Moore Nature Center",
+       "lat": 43.5427738,
+       "lng": -116.0973144,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S413761548",
        "quality": "unreviewed"
       }
      ],
-     "code": "purfin",
+     "code": "sposan",
      "latest": "2026-11-28",
-     "first_flagged": "2026-11-25"
+     "first_flagged": "2026-11-28"
     },
     {
      "taxon_id": null,
@@ -628,139 +905,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Cyanocitta cristata",
-     "common": "Blue Jay",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530721418/medium.jpg",
-      "attribution": "(c) Judy Gallagher, some rights reserved (CC BY)",
-      "license": "cc-by"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 11:56",
-       "place": "Morningwind Neighborhood, Boise, Idaho, US (43.566, -116.161)",
-       "lat": 43.5657729,
-       "lng": -116.1611349,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413770556",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 07:38",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413721452",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-27",
-       "time": "2026-11-27 11:58",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413556513",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-26",
-       "time": "2026-11-26 11:32",
-       "place": "2405 S Royal Meadows Dr, Nampa US-ID 43.54553, -116.52524",
-       "lat": 43.545532,
-       "lng": -116.525241,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413309574",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-26",
-       "time": "2026-11-26 10:59",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413302252",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-26",
-       "time": "2026-11-26 08:10",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413298433",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-25",
-       "time": "2026-11-25 12:24",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413118887",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-24",
-       "time": "2026-11-24 08:13",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S412941509",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-23",
-       "time": "2026-11-23 13:29",
-       "place": "Norfolk Way, Boise US-ID 43.56893, -116.15869",
-       "lat": 43.56893,
-       "lng": -116.158687,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S412724181",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-22",
-       "time": "2026-11-22 08:04",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S412449366",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "blujay",
-     "latest": "2026-11-28",
-     "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
      "sci": "Antigone canadensis",
      "common": "Sandhill Crane",
      "flags": [
@@ -798,106 +942,6 @@
      ],
      "code": "sancra",
      "latest": "2026-11-28",
-     "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Haemorhous cassinii",
-     "common": "Cassin's Finch",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/225768/medium.jpg",
-      "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-11-27",
-       "time": "2026-11-27 13:51",
-       "place": "2991 N Leisure Dr, Boise US-ID 43.63194, -116.25834",
-       "lat": 43.631939,
-       "lng": -116.258337,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413584968",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-17",
-       "time": "2026-11-17 08:00",
-       "place": "Clear Creek Drive (Boise home)",
-       "lat": 43.5909832,
-       "lng": -116.3173896,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S411209861",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-17",
-       "time": "2026-11-17 08:00",
-       "place": "Clear Creek Drive (Boise home)",
-       "lat": 43.5909832,
-       "lng": -116.3173896,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S411209861",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-17",
-       "time": "2026-11-17 08:00",
-       "place": "Clear Creek Drive (Boise home)",
-       "lat": 43.5909832,
-       "lng": -116.3173896,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S411209861",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-16",
-       "time": "2026-11-16 10:52",
-       "place": "6324 W Randolph Dr, Boise US-ID 43.59484, -116.26071",
-       "lat": 43.59484,
-       "lng": -116.260708,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S411015592",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-16",
-       "time": "2026-11-16 10:52",
-       "place": "6324 W Randolph Dr, Boise US-ID 43.59484, -116.26071",
-       "lat": 43.59484,
-       "lng": -116.260708,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S411015592",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-16",
-       "time": "2026-11-16 10:52",
-       "place": "6324 W Randolph Dr, Boise US-ID 43.59484, -116.26071",
-       "lat": 43.59484,
-       "lng": -116.260708,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S411015592",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "casfin",
-     "latest": "2026-11-27",
      "first_flagged": "2026-11-25"
     },
     {
