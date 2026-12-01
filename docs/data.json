@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-11-30T14:02:37+00:00",
+ "generated": "2026-12-01T05:54:18+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,40 +25,8 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 54,
+   "recent_species_total": 56,
    "items": [
-    {
-     "taxon_id": 981,
-     "sci": "Phasianus colchicus",
-     "common": "Ring-necked Pheasant",
-     "flags": [
-      "off_season"
-     ],
-     "baseline_count": 11,
-     "recent_count": 1,
-     "sources": [
-      "inat"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769612519/medium.jpg",
-      "attribution": "(c) Henry Mehlberg, some rights reserved (CC BY-NC)",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "inat",
-       "date": "2026-11-25",
-       "place": "Eagle, ID, USA",
-       "lat": 43.6837401924,
-       "lng": -116.3954887673,
-       "url": "https://www.inaturalist.org/observations/417780939",
-       "quality": "research",
-       "obscured": false
-      }
-     ],
-     "latest": "2026-11-25",
-     "first_flagged": "2026-11-30"
-    },
     {
      "taxon_id": 7120,
      "sci": "Cairina moschata",
@@ -66,7 +34,7 @@
      "flags": [
       "rare"
      ],
-     "baseline_count": 1,
+     "baseline_count": 2,
      "recent_count": 1,
      "sources": [
       "inat"
@@ -92,39 +60,6 @@
      "first_flagged": "2026-11-25"
     },
     {
-     "taxon_id": 474210,
-     "sci": "Spizelloides arborea",
-     "common": "American Tree Sparrow",
-     "flags": [
-      "off_season"
-     ],
-     "baseline_count": 15,
-     "recent_count": 1,
-     "sources": [
-      "inat"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121958198/medium.jpg",
-      "attribution": "(c) Cameron Eckert, some rights reserved (CC BY-NC), uploaded by Cameron Eckert",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "inat",
-       "date": "2026-11-28",
-       "place": "Kuna, ID, US",
-       "lat": 43.458405,
-       "lng": -116.1370166667,
-       "url": "https://www.inaturalist.org/observations/417490379",
-       "quality": "needs_id",
-       "obscured": false
-      }
-     ],
-     "unconfirmed": true,
-     "latest": "2026-11-28",
-     "first_flagged": "2026-11-28"
-    },
-    {
      "taxon_id": null,
      "sci": "Mareca penelope",
      "common": "Eurasian Wigeon",
@@ -142,6 +77,17 @@
       "license": "cc-by-nc"
      },
      "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-11-30",
+       "time": "2026-11-30 11:48",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414256072",
+       "quality": "unreviewed"
+      },
       {
        "source": "ebird",
        "date": "2026-11-29",
@@ -240,20 +186,142 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S412494660",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-22",
-       "time": "2026-11-22 14:37",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": null,
-       "url": "https://ebird.org/checklist/S412494402",
-       "quality": "confirmed"
       }
      ],
      "code": "eurwig",
+     "latest": "2026-11-30",
+     "first_flagged": "2026-11-25"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Cyanocitta cristata",
+     "common": "Blue Jay",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530721418/medium.jpg",
+      "attribution": "(c) Judy Gallagher, some rights reserved (CC BY)",
+      "license": "cc-by"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-11-29",
+       "time": "2026-11-29 15:50",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S414240017",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-29",
+       "time": "2026-11-29 15:50",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S414240016",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-29",
+       "time": "2026-11-29 09:05",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414040265",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-28",
+       "time": "2026-11-28 11:56",
+       "place": "Morningwind Neighborhood, Boise, Idaho, US (43.566, -116.161)",
+       "lat": 43.5657729,
+       "lng": -116.1611349,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S413770556",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-28",
+       "time": "2026-11-28 07:38",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S413721452",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-27",
+       "time": "2026-11-27 11:58",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S413556513",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-26",
+       "time": "2026-11-26 11:32",
+       "place": "2405 S Royal Meadows Dr, Nampa US-ID 43.54553, -116.52524",
+       "lat": 43.545532,
+       "lng": -116.525241,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S413309574",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-26",
+       "time": "2026-11-26 10:59",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S413302252",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-26",
+       "time": "2026-11-26 08:10",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S413298433",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-25",
+       "time": "2026-11-25 12:24",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S413118887",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "blujay",
      "latest": "2026-11-29",
      "first_flagged": "2026-11-25"
     },
@@ -473,39 +541,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S411209861",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-16",
-       "time": "2026-11-16 10:52",
-       "place": "6324 W Randolph Dr, Boise US-ID 43.59484, -116.26071",
-       "lat": 43.59484,
-       "lng": -116.260708,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S411015592",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-16",
-       "time": "2026-11-16 10:52",
-       "place": "6324 W Randolph Dr, Boise US-ID 43.59484, -116.26071",
-       "lat": 43.59484,
-       "lng": -116.260708,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S411015592",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-16",
-       "time": "2026-11-16 10:52",
-       "place": "6324 W Randolph Dr, Boise US-ID 43.59484, -116.26071",
-       "lat": 43.59484,
-       "lng": -116.260708,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S411015592",
-       "quality": "confirmed"
       }
      ],
      "code": "casfin",
@@ -631,139 +666,6 @@
       }
      ],
      "code": "pilwoo",
-     "latest": "2026-11-29",
-     "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Cyanocitta cristata",
-     "common": "Blue Jay",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530721418/medium.jpg",
-      "attribution": "(c) Judy Gallagher, some rights reserved (CC BY)",
-      "license": "cc-by"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-11-29",
-       "time": "2026-11-29 09:05",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414040265",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 11:56",
-       "place": "Morningwind Neighborhood, Boise, Idaho, US (43.566, -116.161)",
-       "lat": 43.5657729,
-       "lng": -116.1611349,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413770556",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 07:38",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413721452",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-27",
-       "time": "2026-11-27 11:58",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413556513",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-26",
-       "time": "2026-11-26 11:32",
-       "place": "2405 S Royal Meadows Dr, Nampa US-ID 43.54553, -116.52524",
-       "lat": 43.545532,
-       "lng": -116.525241,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413309574",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-26",
-       "time": "2026-11-26 10:59",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413302252",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-26",
-       "time": "2026-11-26 08:10",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413298433",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-25",
-       "time": "2026-11-25 12:24",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413118887",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-24",
-       "time": "2026-11-24 08:13",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S412941509",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-23",
-       "time": "2026-11-23 13:29",
-       "place": "Norfolk Way, Boise US-ID 43.56893, -116.15869",
-       "lat": 43.56893,
-       "lng": -116.158687,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S412724181",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "blujay",
      "latest": "2026-11-29",
      "first_flagged": "2026-11-25"
     },
