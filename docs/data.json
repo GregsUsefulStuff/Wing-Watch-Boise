@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-01T05:54:18+00:00",
+ "generated": "2026-12-02T13:09:20+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,38 +25,139 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 56,
+   "recent_species_total": 52,
    "items": [
     {
-     "taxon_id": 7120,
-     "sci": "Cairina moschata",
-     "common": "Muscovy Duck",
+     "taxon_id": null,
+     "sci": "Haemorhous purpureus",
+     "common": "Purple Finch",
      "flags": [
-      "rare"
+      "notable"
      ],
-     "baseline_count": 2,
-     "recent_count": 1,
+     "baseline_count": null,
+     "recent_count": 0,
      "sources": [
-      "inat"
+      "ebird"
      ],
      "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765142768/medium.jpg",
-      "attribution": "(c) jamesjarrett00, some rights reserved (CC BY-NC)",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249715786/medium.jpeg",
+      "attribution": "(c) Tom Murray, some rights reserved (CC BY-NC), uploaded by Tom Murray",
       "license": "cc-by-nc"
      },
      "sightings": [
       {
-       "source": "inat",
-       "date": "2026-11-17",
-       "place": "Boise State University District, Boise, ID, USA",
-       "lat": 43.6128024003,
-       "lng": -116.2235910882,
-       "url": "https://www.inaturalist.org/observations/415521702",
-       "quality": "research",
-       "obscured": false
+       "source": "ebird",
+       "date": "2026-12-01",
+       "time": "2026-12-01 12:42",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S414452938",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-01",
+       "time": "2026-12-01 10:16",
+       "place": "Kathryn Albertson Park, Boise US-ID (43.6151,-116.2279)",
+       "lat": 43.615062,
+       "lng": -116.227864,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S414433477",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-01",
+       "time": "2026-12-01 09:38",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 3,
+       "url": "https://ebird.org/checklist/S414449335",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-01",
+       "time": "2026-12-01 09:38",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 3,
+       "url": "https://ebird.org/checklist/S414428888",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-01",
+       "time": "2026-12-01 09:37",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414413095",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-29",
+       "time": "2026-11-29 11:01",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414061826",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-29",
+       "time": "2026-11-29 10:50",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414069429",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-28",
+       "time": "2026-11-28 14:12",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S413862624",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-28",
+       "time": "2026-11-28 14:12",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S413862624",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-28",
+       "time": "2026-11-28 14:12",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S413862624",
+       "quality": "confirmed"
       }
      ],
-     "latest": "2026-11-17",
+     "code": "purfin",
+     "latest": "2026-12-01",
      "first_flagged": "2026-11-25"
     },
     {
@@ -218,7 +319,7 @@
        "lat": 43.58203,
        "lng": -116.16031,
        "count": 2,
-       "url": "https://ebird.org/checklist/S414240017",
+       "url": "https://ebird.org/checklist/S414240016",
        "quality": "unreviewed"
       },
       {
@@ -229,7 +330,7 @@
        "lat": 43.58203,
        "lng": -116.16031,
        "count": 2,
-       "url": "https://ebird.org/checklist/S414240016",
+       "url": "https://ebird.org/checklist/S414240017",
        "quality": "unreviewed"
       },
       {
@@ -327,139 +428,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Haemorhous purpureus",
-     "common": "Purple Finch",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249715786/medium.jpeg",
-      "attribution": "(c) Tom Murray, some rights reserved (CC BY-NC), uploaded by Tom Murray",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-11-29",
-       "time": "2026-11-29 11:01",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414061826",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-29",
-       "time": "2026-11-29 10:50",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414069429",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 14:12",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413862624",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 14:12",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413862624",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 14:12",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413862624",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 14:12",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413859316",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 14:12",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413859316",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 14:12",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413859316",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 12:46",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413795173",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 12:46",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S413795173",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "purfin",
-     "latest": "2026-11-29",
-     "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
      "sci": "Haemorhous cassinii",
      "common": "Cassin's Finch",
      "flags": [
@@ -507,39 +475,6 @@
        "lng": -116.258337,
        "count": 1,
        "url": "https://ebird.org/checklist/S413584968",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-17",
-       "time": "2026-11-17 08:00",
-       "place": "Clear Creek Drive (Boise home)",
-       "lat": 43.5909832,
-       "lng": -116.3173896,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S411209861",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-17",
-       "time": "2026-11-17 08:00",
-       "place": "Clear Creek Drive (Boise home)",
-       "lat": 43.5909832,
-       "lng": -116.3173896,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S411209861",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-17",
-       "time": "2026-11-17 08:00",
-       "place": "Clear Creek Drive (Boise home)",
-       "lat": 43.5909832,
-       "lng": -116.3173896,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S411209861",
        "quality": "confirmed"
       }
      ],
@@ -797,39 +732,6 @@
        "lng": -115.9786534,
        "count": 10,
        "url": "https://ebird.org/checklist/S411697132",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-17",
-       "time": "2026-11-17 12:09",
-       "place": "Lucky Peak SP--Spring Shores Marina Unit",
-       "lat": 43.5935242,
-       "lng": -115.9786534,
-       "count": 6,
-       "url": "https://ebird.org/checklist/S411255553",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-17",
-       "time": "2026-11-17 12:09",
-       "place": "Lucky Peak SP--Spring Shores Marina Unit",
-       "lat": 43.5935242,
-       "lng": -115.9786534,
-       "count": 6,
-       "url": "https://ebird.org/checklist/S411255553",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-17",
-       "time": "2026-11-17 12:09",
-       "place": "Lucky Peak SP--Spring Shores Marina Unit",
-       "lat": 43.5935242,
-       "lng": -115.9786534,
-       "count": 6,
-       "url": "https://ebird.org/checklist/S411255553",
        "quality": "confirmed"
       }
      ],
@@ -1352,80 +1254,6 @@
      ],
      "code": "gocspa",
      "latest": "2026-11-18",
-     "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Cardellina pusilla",
-     "common": "Wilson's Warbler",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": null,
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-11-17",
-       "time": "2026-11-17 14:14",
-       "place": "stakeout Prothonotary Warbler, Barber Valley (Nov 2026)",
-       "lat": 43.5678259,
-       "lng": -116.1258082,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S411250482",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-17",
-       "time": "2026-11-17 14:10",
-       "place": "3760 S Harris Ranch Ave, Boise US-ID 43.56764, -116.12594",
-       "lat": 43.567642,
-       "lng": -116.125943,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S411270498",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-17",
-       "time": "2026-11-17 14:10",
-       "place": "3760 S Harris Ranch Ave, Boise US-ID 43.56764, -116.12594",
-       "lat": 43.567642,
-       "lng": -116.125943,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S411271454",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-17",
-       "time": "2026-11-17 14:10",
-       "place": "3760 S Harris Ranch Ave, Boise US-ID 43.56764, -116.12594",
-       "lat": 43.567642,
-       "lng": -116.125943,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S411282710",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-17",
-       "time": "2026-11-17 14:10",
-       "place": "3760 S Harris Ranch Ave, Boise US-ID 43.56764, -116.12594",
-       "lat": 43.567642,
-       "lng": -116.125943,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S411398398",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "wlswar",
-     "latest": "2026-11-17",
      "first_flagged": "2026-11-25"
     }
    ]
