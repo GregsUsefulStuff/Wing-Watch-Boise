@@ -114,5 +114,26 @@
   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
   "license": "cc-by-nc"
  },
- "archilochus alexandri": null
+ "archilochus alexandri": null,
+ "mergus serrator": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30683519/medium.jpg",
+  "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal",
+  "license": "cc-by-nc"
+ },
+ "aechmophorus clarkii": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244752349/medium.jpg",
+  "attribution": "(c) Scott Baxter, some rights reserved (CC BY-NC), uploaded by Scott Baxter",
+  "license": "cc-by-nc"
+ },
+ "oxyura jamaicensis": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399154969/medium.jpg",
+  "attribution": "(c) Chris Fisher, some rights reserved (CC BY-NC), uploaded by Chris Fisher",
+  "license": "cc-by-nc"
+ },
+ "chroicocephalus philadelphia": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211016518/medium.jpg",
+  "attribution": "(c) Scott O'Donnell, some rights reserved (CC BY-NC), uploaded by Scott O'Donnell",
+  "license": "cc-by-nc"
+ },
+ "anas crecca": null
 }
