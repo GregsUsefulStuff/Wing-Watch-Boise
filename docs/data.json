@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-04T13:48:29+00:00",
+ "generated": "2026-12-04T22:36:50+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,7 +25,7 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 55,
+   "recent_species_total": 57,
    "items": [
     {
      "taxon_id": null,
@@ -162,6 +162,51 @@
     },
     {
      "taxon_id": null,
+     "sci": "Mergus serrator",
+     "common": "Red-breasted Merganser",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30683519/medium.jpg",
+      "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 11:28",
+       "place": "Lucky Peak SP--Spring Shores Marina Unit",
+       "lat": 43.5935242,
+       "lng": -115.9786534,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414830443",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 11:28",
+       "place": "Lucky Peak SP--Spring Shores Marina Unit",
+       "lat": 43.5935242,
+       "lng": -115.9786534,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414830443",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "rebmer",
+     "latest": "2026-12-03",
+     "first_flagged": "2026-12-04"
+    },
+    {
+     "taxon_id": null,
      "sci": "Aechmophorus occidentalis",
      "common": "Western Grebe",
      "flags": [
@@ -221,131 +266,11 @@
        "count": 5,
        "url": "https://ebird.org/checklist/S413867214",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-20",
-       "time": "2026-11-20 11:56",
-       "place": "Lucky Peak SP--Spring Shores Marina Unit",
-       "lat": 43.5935242,
-       "lng": -115.9786534,
-       "count": 11,
-       "url": "https://ebird.org/checklist/S414838652",
-       "quality": "unreviewed"
       }
      ],
      "code": "wesgre",
      "latest": "2026-12-03",
      "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Mergus serrator",
-     "common": "Red-breasted Merganser",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30683519/medium.jpg",
-      "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 11:28",
-       "place": "Lucky Peak SP--Spring Shores Marina Unit",
-       "lat": 43.5935242,
-       "lng": -115.9786534,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414830443",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 11:28",
-       "place": "Lucky Peak SP--Spring Shores Marina Unit",
-       "lat": 43.5935242,
-       "lng": -115.9786534,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414830443",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "rebmer",
-     "latest": "2026-12-03",
-     "first_flagged": "2026-12-04"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Archilochus alexandri",
-     "common": "Black-chinned Hummingbird",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": null,
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 09:41",
-       "place": "Spinnaker",
-       "lat": 43.5773266,
-       "lng": -116.1680808,
-       "count": null,
-       "url": "https://ebird.org/checklist/S414781941",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "bkchum",
-     "latest": "2026-12-03",
-     "first_flagged": "2026-12-03"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Pandion haliaetus",
-     "common": "Osprey",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6903515/medium.jpg",
-      "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 09:41",
-       "place": "Spinnaker",
-       "lat": 43.5773266,
-       "lng": -116.1680808,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414781941",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "osprey",
-     "latest": "2026-12-03",
-     "first_flagged": "2026-12-03"
     },
     {
      "taxon_id": null,
@@ -450,17 +375,6 @@
        "lat": 43.614321,
        "lng": -116.2247446,
        "count": 7,
-       "url": "https://ebird.org/checklist/S414642621",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-02",
-       "time": "2026-12-02 12:05",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 7,
        "url": "https://ebird.org/checklist/S414634989",
        "quality": "unreviewed"
       },
@@ -473,6 +387,17 @@
        "lng": -116.2247446,
        "count": 3,
        "url": "https://ebird.org/checklist/S414609718",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-02",
+       "time": "2026-12-02 10:20",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S414637112",
        "quality": "unreviewed"
       }
      ],
@@ -758,17 +683,6 @@
        "lat": 43.614321,
        "lng": -116.2247446,
        "count": 1,
-       "url": "https://ebird.org/checklist/S414642621",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-02",
-       "time": "2026-12-02 12:05",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
        "url": "https://ebird.org/checklist/S414641446",
        "quality": "unreviewed"
       },
@@ -836,6 +750,17 @@
        "lng": -116.2247446,
        "count": 1,
        "url": "https://ebird.org/checklist/S413145578",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-11-25",
+       "time": "2026-11-25 13:43",
+       "place": "Ann Morrison Park--Duck Island",
+       "lat": 43.6119029,
+       "lng": -116.2240005,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S413147042",
        "quality": "confirmed"
       }
      ],
@@ -1157,17 +1082,6 @@
        "count": 30,
        "url": "https://ebird.org/checklist/S413728426",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-20",
-       "time": "2026-11-20 12:28",
-       "place": "4164 W Farlam Dr, Meridian US-ID 43.61106, -116.44582",
-       "lat": 43.611061,
-       "lng": -116.445825,
-       "count": 30,
-       "url": "https://ebird.org/checklist/S411840335",
-       "quality": "confirmed"
       }
      ],
      "code": "sancra",
@@ -1320,115 +1234,6 @@
      "code": "brthum",
      "latest": "2026-11-21",
      "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Oxyura jamaicensis",
-     "common": "Ruddy Duck",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399154969/medium.jpg",
-      "attribution": "(c) Chris Fisher, some rights reserved (CC BY-NC), uploaded by Chris Fisher",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-11-20",
-       "time": "2026-11-20 11:56",
-       "place": "Lucky Peak SP--Spring Shores Marina Unit",
-       "lat": 43.5935242,
-       "lng": -115.9786534,
-       "count": 8,
-       "url": "https://ebird.org/checklist/S414838652",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "rudduc",
-     "latest": "2026-11-20",
-     "first_flagged": "2026-12-04"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Chroicocephalus philadelphia",
-     "common": "Bonaparte's Gull",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211016518/medium.jpg",
-      "attribution": "(c) Scott O'Donnell, some rights reserved (CC BY-NC), uploaded by Scott O'Donnell",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-11-20",
-       "time": "2026-11-20 11:56",
-       "place": "Lucky Peak SP--Spring Shores Marina Unit",
-       "lat": 43.5935242,
-       "lng": -115.9786534,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414838652",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-20",
-       "time": "2026-11-20 11:56",
-       "place": "Lucky Peak SP--Spring Shores Marina Unit",
-       "lat": 43.5935242,
-       "lng": -115.9786534,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414838652",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "bongul",
-     "latest": "2026-11-20",
-     "first_flagged": "2026-12-04"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Anas crecca",
-     "common": "Green-winged Teal",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": null,
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-11-20",
-       "time": "2026-11-20 11:56",
-       "place": "Lucky Peak SP--Spring Shores Marina Unit",
-       "lat": 43.5935242,
-       "lng": -115.9786534,
-       "count": 10,
-       "url": "https://ebird.org/checklist/S414838652",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "gnwtea",
-     "latest": "2026-11-20",
-     "first_flagged": "2026-12-04"
     }
    ]
   }
