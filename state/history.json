@@ -85,7 +85,7 @@
  },
  "birds:spatula cyanoptera": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-11-27"
+  "last_seen": "2026-12-06"
  },
  "birds:colaptes auratus": {
   "first_flagged": "2026-11-26",
@@ -138,5 +138,9 @@
  "birds:anas crecca": {
   "first_flagged": "2026-12-04",
   "last_seen": "2026-12-04"
+ },
+ "birds:buteo swainsoni": {
+  "first_flagged": "2026-12-06",
+  "last_seen": "2026-12-06"
  }
 }
