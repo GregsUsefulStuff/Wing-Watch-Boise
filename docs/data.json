@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-06T22:24:11+00:00",
+ "generated": "2026-12-07T13:49:27+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -27,6 +27,62 @@
    "emoji": "🐦",
    "recent_species_total": 55,
    "items": [
+    {
+     "taxon_id": null,
+     "sci": "Pandion haliaetus",
+     "common": "Osprey",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6903515/medium.jpg",
+      "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-06",
+       "time": "2026-12-06 14:39",
+       "place": "Boise River at S. Eckert Bridge and Barber Dam",
+       "lat": 43.5651111,
+       "lng": -116.1319223,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415610571",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-05",
+       "time": "2026-12-05 13:14",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415321626",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-05",
+       "time": "2026-12-05 13:14",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415319191",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "osprey",
+     "latest": "2026-12-06",
+     "first_flagged": "2026-12-03"
+    },
     {
      "taxon_id": null,
      "sci": "Spatula cyanoptera",
@@ -331,51 +387,6 @@
      "code": "brdowl",
      "latest": "2026-12-05",
      "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Pandion haliaetus",
-     "common": "Osprey",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6903515/medium.jpg",
-      "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-05",
-       "time": "2026-12-05 13:14",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415321626",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-05",
-       "time": "2026-12-05 13:14",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415319191",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "osprey",
-     "latest": "2026-12-05",
-     "first_flagged": "2026-12-03"
     },
     {
      "taxon_id": null,
