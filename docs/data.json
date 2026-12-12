@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-11T19:50:25+00:00",
+ "generated": "2026-12-12T18:32:46+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -27,6 +27,272 @@
    "emoji": "🐦",
    "recent_species_total": 43,
    "items": [
+    {
+     "taxon_id": null,
+     "sci": "Sphyrapicus nuchalis",
+     "common": "Red-naped Sapsucker",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26994711/medium.jpeg",
+      "attribution": "(c) guyincognito, some rights reserved (CC BY-NC), uploaded by guyincognito",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-12",
+       "time": "2026-12-12 08:24",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416689080",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-09",
+       "time": "2026-12-09 08:31",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416135378",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-09",
+       "time": "2026-12-09 08:31",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416135227",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-08",
+       "time": "2026-12-08 12:39",
+       "place": "Home",
+       "lat": 43.6986008,
+       "lng": -116.3274078,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415960091",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-08",
+       "time": "2026-12-08 12:39",
+       "place": "Home",
+       "lat": 43.6986008,
+       "lng": -116.3274078,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415960091",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-08",
+       "time": "2026-12-08 12:39",
+       "place": "Home",
+       "lat": 43.6986008,
+       "lng": -116.3274078,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415960091",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-08",
+       "time": "2026-12-08 12:39",
+       "place": "Home",
+       "lat": 43.6986008,
+       "lng": -116.3274078,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415960091",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-08",
+       "time": "2026-12-08 12:39",
+       "place": "Home",
+       "lat": 43.6986008,
+       "lng": -116.3274078,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415960091",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-08",
+       "time": "2026-12-08 11:37",
+       "place": "Terry Day Park",
+       "lat": 43.5907391,
+       "lng": -116.2062287,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416004872",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-08",
+       "time": "2026-12-08 10:22",
+       "place": "Lucky Peak SP--Discovery Unit",
+       "lat": 43.5252151,
+       "lng": -116.0651493,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415955756",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "rensap",
+     "latest": "2026-12-12",
+     "first_flagged": "2026-11-25"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Dryocopus pileatus",
+     "common": "Pileated Woodpecker",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168915535/medium.jpg",
+      "attribution": "(c) Joshlaymon, some rights reserved (CC BY-SA)",
+      "license": "cc-by-sa"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-11",
+       "time": "2026-12-11 14:59",
+       "place": "Barber Park",
+       "lat": 43.5674381,
+       "lng": -116.1348224,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416536799",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-10",
+       "time": "2026-12-10 07:58",
+       "place": "River",
+       "lat": 43.581062,
+       "lng": -116.157978,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416283366",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-08",
+       "time": "2026-12-08 08:30",
+       "place": "Barber Park",
+       "lat": 43.5674381,
+       "lng": -116.1348224,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415988926",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-07",
+       "time": "2026-12-07 08:20",
+       "place": "Boise River Greenbelt at Parkcenter Bridge Pond Mile SE 4",
+       "lat": 43.5753621,
+       "lng": -116.1520797,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415810172",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-07",
+       "time": "2026-12-07 08:20",
+       "place": "Boise River Greenbelt at Parkcenter Bridge Pond Mile SE 4",
+       "lat": 43.5753621,
+       "lng": -116.1520797,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415810172",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-07",
+       "time": "2026-12-07 08:20",
+       "place": "Boise River Greenbelt at Parkcenter Bridge Pond Mile SE 4",
+       "lat": 43.5753621,
+       "lng": -116.1520797,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415810172",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-02",
+       "time": "2026-12-02 10:56",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414642618",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-02",
+       "time": "2026-12-02 10:56",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414642618",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-02",
+       "time": "2026-12-02 10:56",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414642618",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-02",
+       "time": "2026-12-02 10:56",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414642618",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "pilwoo",
+     "latest": "2026-12-11",
+     "first_flagged": "2026-11-25"
+    },
     {
      "taxon_id": null,
      "sci": "Buteo lineatus",
@@ -64,6 +330,17 @@
        "lat": 43.614321,
        "lng": -116.2247446,
        "count": 1,
+       "url": "https://ebird.org/checklist/S414634989",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-02",
+       "time": "2026-12-02 12:05",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 1,
        "url": "https://ebird.org/checklist/S415506073",
        "quality": "unreviewed"
       },
@@ -87,17 +364,6 @@
        "lng": -116.2247446,
        "count": 1,
        "url": "https://ebird.org/checklist/S414640866",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-02",
-       "time": "2026-12-02 12:05",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414634989",
        "quality": "unreviewed"
       }
      ],
@@ -240,139 +506,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Dryocopus pileatus",
-     "common": "Pileated Woodpecker",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168915535/medium.jpg",
-      "attribution": "(c) Joshlaymon, some rights reserved (CC BY-SA)",
-      "license": "cc-by-sa"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-10",
-       "time": "2026-12-10 07:58",
-       "place": "River",
-       "lat": 43.581062,
-       "lng": -116.157978,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416283366",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 08:30",
-       "place": "Barber Park",
-       "lat": 43.5674381,
-       "lng": -116.1348224,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415988926",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-07",
-       "time": "2026-12-07 08:20",
-       "place": "Boise River Greenbelt at Parkcenter Bridge Pond Mile SE 4",
-       "lat": 43.5753621,
-       "lng": -116.1520797,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415810172",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-07",
-       "time": "2026-12-07 08:20",
-       "place": "Boise River Greenbelt at Parkcenter Bridge Pond Mile SE 4",
-       "lat": 43.5753621,
-       "lng": -116.1520797,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415810172",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-07",
-       "time": "2026-12-07 08:20",
-       "place": "Boise River Greenbelt at Parkcenter Bridge Pond Mile SE 4",
-       "lat": 43.5753621,
-       "lng": -116.1520797,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415810172",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-02",
-       "time": "2026-12-02 10:56",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414642618",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-02",
-       "time": "2026-12-02 10:56",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414642618",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-02",
-       "time": "2026-12-02 10:56",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414642618",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-02",
-       "time": "2026-12-02 10:56",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414642618",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-29",
-       "time": "2026-11-29 09:05",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414040265",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "pilwoo",
-     "latest": "2026-12-10",
-     "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
      "sci": "Haemorhous purpureus",
      "common": "Purple Finch",
      "flags": [
@@ -496,144 +629,11 @@
        "lat": 43.614321,
        "lng": -116.2247446,
        "count": 1,
-       "url": "https://ebird.org/checklist/S414835298",
+       "url": "https://ebird.org/checklist/S414799568",
        "quality": "confirmed"
       }
      ],
      "code": "purfin",
-     "latest": "2026-12-09",
-     "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Sphyrapicus nuchalis",
-     "common": "Red-naped Sapsucker",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26994711/medium.jpeg",
-      "attribution": "(c) guyincognito, some rights reserved (CC BY-NC), uploaded by guyincognito",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-09",
-       "time": "2026-12-09 08:31",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416135378",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-09",
-       "time": "2026-12-09 08:31",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416135227",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 12:39",
-       "place": "Home",
-       "lat": 43.6986008,
-       "lng": -116.3274078,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415960091",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 12:39",
-       "place": "Home",
-       "lat": 43.6986008,
-       "lng": -116.3274078,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415960091",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 12:39",
-       "place": "Home",
-       "lat": 43.6986008,
-       "lng": -116.3274078,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415960091",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 12:39",
-       "place": "Home",
-       "lat": 43.6986008,
-       "lng": -116.3274078,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415960091",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 12:39",
-       "place": "Home",
-       "lat": 43.6986008,
-       "lng": -116.3274078,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415960091",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 11:37",
-       "place": "Terry Day Park",
-       "lat": 43.5907391,
-       "lng": -116.2062287,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416004872",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 10:22",
-       "place": "Lucky Peak SP--Discovery Unit",
-       "lat": 43.5252151,
-       "lng": -116.0651493,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415955756",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 10:22",
-       "place": "Lucky Peak SP--Discovery Unit",
-       "lat": 43.5252151,
-       "lng": -116.0651493,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415984822",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "rensap",
      "latest": "2026-12-09",
      "first_flagged": "2026-11-25"
     },
@@ -720,28 +720,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S414826416",
        "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 12:21",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413781174",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 09:47",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413752986",
-       "quality": "confirmed"
       }
      ],
      "code": "eurwig",
@@ -775,7 +753,7 @@
        "lng": -116.2247446,
        "count": 1,
        "url": "https://ebird.org/checklist/S415793338",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -786,7 +764,7 @@
        "lng": -116.2247446,
        "count": 1,
        "url": "https://ebird.org/checklist/S415234452",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -797,7 +775,7 @@
        "lng": -116.155688,
        "count": 2,
        "url": "https://ebird.org/checklist/S414652173",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -808,7 +786,7 @@
        "lng": -116.1622222,
        "count": 1,
        "url": "https://ebird.org/checklist/S414651509",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -819,7 +797,7 @@
        "lng": -116.2247446,
        "count": 1,
        "url": "https://ebird.org/checklist/S414616491",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -830,7 +808,7 @@
        "lng": -116.16031,
        "count": 2,
        "url": "https://ebird.org/checklist/S414240016",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -841,7 +819,7 @@
        "lng": -116.16031,
        "count": 2,
        "url": "https://ebird.org/checklist/S414240017",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -852,28 +830,6 @@
        "lng": -116.16031,
        "count": 1,
        "url": "https://ebird.org/checklist/S414040265",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 11:56",
-       "place": "Morningwind Neighborhood, Boise, Idaho, US (43.566, -116.161)",
-       "lat": 43.5657729,
-       "lng": -116.1611349,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413770556",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 07:38",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413721452",
        "quality": "confirmed"
       }
      ],
@@ -1193,17 +1149,6 @@
        "count": 7,
        "url": "https://ebird.org/checklist/S414830443",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 12:20",
-       "place": "Lucky Peak SP--Spring Shores Marina Unit",
-       "lat": 43.5935242,
-       "lng": -115.9786534,
-       "count": 5,
-       "url": "https://ebird.org/checklist/S413867214",
-       "quality": "confirmed"
       }
      ],
      "code": "wesgre",
@@ -1328,97 +1273,11 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S413867273",
        "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 10:02",
-       "place": "Intermountain Bird Observatory Diane Moore Nature Center",
-       "lat": 43.5427738,
-       "lng": -116.0973144,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413761548",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 10:02",
-       "place": "Intermountain Bird Observatory Diane Moore Nature Center",
-       "lat": 43.5427738,
-       "lng": -116.0973144,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413761550",
-       "quality": "unreviewed"
       }
      ],
      "code": "sposan",
      "latest": "2026-11-28",
      "first_flagged": "2026-11-28"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Junco hyemalis",
-     "common": "Dark-eyed Junco (Slate-colored/cismontanus/Slate-colored x Oregon)",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111714701/medium.jpeg",
-      "attribution": "(c) Craig K. Hunt, some rights reserved (CC BY-NC), uploaded by Craig K. Hunt",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 12:20",
-       "place": "Lucky Peak SP--Spring Shores Marina Unit",
-       "lat": 43.5935242,
-       "lng": -115.9786534,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413867214",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "daejun5",
-     "latest": "2026-11-28",
-     "first_flagged": "2026-11-29"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Antigone canadensis",
-     "common": "Sandhill Crane",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": null,
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 09:29",
-       "place": "Idaho Center Parking, Nampa, Idaho, US (43.607, -116.508)",
-       "lat": 43.6067303,
-       "lng": -116.5080776,
-       "count": 30,
-       "url": "https://ebird.org/checklist/S413728426",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "sancra",
-     "latest": "2026-11-28",
-     "first_flagged": "2026-11-25"
     }
    ]
   }
