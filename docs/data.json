@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-12T18:32:46+00:00",
+ "generated": "2026-12-13T17:59:58+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,8 +25,287 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 43,
+   "recent_species_total": 42,
    "items": [
+    {
+     "taxon_id": null,
+     "sci": "Pandion haliaetus",
+     "common": "Osprey",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6903515/medium.jpg",
+      "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-12",
+       "time": "2026-12-12 12:35",
+       "place": "6543 North Glenwood Street, Garden City, Idaho, US (43.664, -116.279)",
+       "lat": 43.6636996,
+       "lng": -116.2793763,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416730853",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-06",
+       "time": "2026-12-06 14:39",
+       "place": "Boise River at S. Eckert Bridge and Barber Dam",
+       "lat": 43.5651111,
+       "lng": -116.1319223,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415610571",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-05",
+       "time": "2026-12-05 13:14",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415319191",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-05",
+       "time": "2026-12-05 13:14",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415321626",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "osprey",
+     "latest": "2026-12-12",
+     "first_flagged": "2026-12-03"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Actitis macularius",
+     "common": "Spotted Sandpiper",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46532647/medium.jpg",
+      "attribution": "(c) Jason Headley, some rights reserved (CC BY-NC), uploaded by Jason Headley",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-12",
+       "time": "2026-12-12 11:54",
+       "place": "Intermountain Bird Observatory Diane Moore Nature Center",
+       "lat": 43.5427738,
+       "lng": -116.0973144,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416759186",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-12",
+       "time": "2026-12-12 11:54",
+       "place": "Intermountain Bird Observatory Diane Moore Nature Center",
+       "lat": 43.5427738,
+       "lng": -116.0973144,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416736754",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "sposan",
+     "latest": "2026-12-12",
+     "first_flagged": "2026-11-28"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Cathartes aura",
+     "common": "Turkey Vulture",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52277010/medium.jpg",
+      "attribution": "(c) Seig, some rights reserved (CC BY), uploaded by Seig",
+      "license": "cc-by"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-12",
+       "time": "2026-12-12 11:34",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416728751",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "turvul",
+     "latest": "2026-12-12",
+     "first_flagged": "2026-12-13"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Haemorhous purpureus",
+     "common": "Purple Finch",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249715786/medium.jpeg",
+      "attribution": "(c) Tom Murray, some rights reserved (CC BY-NC), uploaded by Tom Murray",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-12",
+       "time": "2026-12-12 11:15",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S416744450",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-12",
+       "time": "2026-12-12 11:15",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S416795849",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-09",
+       "time": "2026-12-09 09:50",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416121039",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-07",
+       "time": "2026-12-07 10:55",
+       "place": "Kathryn Albertson Park, Boise US-ID 43.61459, -116.22609",
+       "lat": 43.61459,
+       "lng": -116.226086,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S415989824",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-06",
+       "time": "2026-12-06 08:01",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": null,
+       "url": "https://ebird.org/checklist/S415513507",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-05",
+       "time": "2026-12-05 08:36",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415234452",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-05",
+       "time": "2026-12-05 08:30",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S415359528",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-05",
+       "time": "2026-12-05 08:30",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S415359528",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-05",
+       "time": "2026-12-05 08:30",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S415359528",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-05",
+       "time": "2026-12-05 08:30",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S415359528",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "purfin",
+     "latest": "2026-12-12",
+     "first_flagged": "2026-11-25"
+    },
     {
      "taxon_id": null,
      "sci": "Sphyrapicus nuchalis",
@@ -54,7 +333,7 @@
        "lng": -116.2309755,
        "count": 1,
        "url": "https://ebird.org/checklist/S416689080",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -65,7 +344,7 @@
        "lng": -116.2309755,
        "count": 1,
        "url": "https://ebird.org/checklist/S416135378",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -76,7 +355,7 @@
        "lng": -116.2309755,
        "count": 1,
        "url": "https://ebird.org/checklist/S416135227",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -153,7 +432,7 @@
        "lng": -116.0651493,
        "count": 1,
        "url": "https://ebird.org/checklist/S415955756",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       }
      ],
      "code": "rensap",
@@ -209,17 +488,6 @@
        "lng": -116.1348224,
        "count": 1,
        "url": "https://ebird.org/checklist/S415988926",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-07",
-       "time": "2026-12-07 08:20",
-       "place": "Boise River Greenbelt at Parkcenter Bridge Pond Mile SE 4",
-       "lat": 43.5753621,
-       "lng": -116.1520797,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415810172",
        "quality": "confirmed"
       },
       {
@@ -246,14 +514,14 @@
       },
       {
        "source": "ebird",
-       "date": "2026-12-02",
-       "time": "2026-12-02 10:56",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
+       "date": "2026-12-07",
+       "time": "2026-12-07 08:20",
+       "place": "Boise River Greenbelt at Parkcenter Bridge Pond Mile SE 4",
+       "lat": 43.5753621,
+       "lng": -116.1520797,
        "count": 1,
-       "url": "https://ebird.org/checklist/S414642618",
-       "quality": "unreviewed"
+       "url": "https://ebird.org/checklist/S415810172",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -264,7 +532,7 @@
        "lng": -116.16031,
        "count": 1,
        "url": "https://ebird.org/checklist/S414642618",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -275,7 +543,7 @@
        "lng": -116.16031,
        "count": 1,
        "url": "https://ebird.org/checklist/S414642618",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -286,7 +554,18 @@
        "lng": -116.16031,
        "count": 1,
        "url": "https://ebird.org/checklist/S414642618",
-       "quality": "unreviewed"
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-02",
+       "time": "2026-12-02 10:56",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414642618",
+       "quality": "confirmed"
       }
      ],
      "code": "pilwoo",
@@ -320,7 +599,7 @@
        "lng": -116.2247446,
        "count": null,
        "url": "https://ebird.org/checklist/S416470628",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -506,139 +785,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Haemorhous purpureus",
-     "common": "Purple Finch",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249715786/medium.jpeg",
-      "attribution": "(c) Tom Murray, some rights reserved (CC BY-NC), uploaded by Tom Murray",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-09",
-       "time": "2026-12-09 09:50",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416121039",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-07",
-       "time": "2026-12-07 10:55",
-       "place": "Kathryn Albertson Park, Boise US-ID 43.61459, -116.22609",
-       "lat": 43.61459,
-       "lng": -116.226086,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S415989824",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-06",
-       "time": "2026-12-06 08:01",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": null,
-       "url": "https://ebird.org/checklist/S415513507",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-05",
-       "time": "2026-12-05 08:36",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415234452",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-05",
-       "time": "2026-12-05 08:30",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S415359528",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-05",
-       "time": "2026-12-05 08:30",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S415359528",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-05",
-       "time": "2026-12-05 08:30",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S415359528",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-05",
-       "time": "2026-12-05 08:30",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S415359528",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-04",
-       "time": "2026-12-04 13:20",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": null,
-       "url": "https://ebird.org/checklist/S415038508",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 09:11",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414799568",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "purfin",
-     "latest": "2026-12-09",
-     "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
      "sci": "Mareca penelope",
      "common": "Eurasian Wigeon",
      "flags": [
@@ -664,7 +810,7 @@
        "lng": -116.3466768,
        "count": 1,
        "url": "https://ebird.org/checklist/S415986720",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -675,7 +821,7 @@
        "lng": -116.3466768,
        "count": 1,
        "url": "https://ebird.org/checklist/S414832998",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -686,7 +832,7 @@
        "lng": -116.3466768,
        "count": 1,
        "url": "https://ebird.org/checklist/S414832998",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -697,7 +843,7 @@
        "lng": -116.3466768,
        "count": 1,
        "url": "https://ebird.org/checklist/S414256072",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -709,17 +855,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S414102161",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 14:36",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414826416",
-       "quality": "unreviewed"
       }
      ],
      "code": "eurwig",
@@ -807,7 +942,7 @@
        "lat": 43.58203,
        "lng": -116.16031,
        "count": 2,
-       "url": "https://ebird.org/checklist/S414240016",
+       "url": "https://ebird.org/checklist/S414240017",
        "quality": "confirmed"
       },
       {
@@ -818,80 +953,13 @@
        "lat": 43.58203,
        "lng": -116.16031,
        "count": 2,
-       "url": "https://ebird.org/checklist/S414240017",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-29",
-       "time": "2026-11-29 09:05",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414040265",
+       "url": "https://ebird.org/checklist/S414240016",
        "quality": "confirmed"
       }
      ],
      "code": "blujay",
      "latest": "2026-12-07",
      "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Pandion haliaetus",
-     "common": "Osprey",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6903515/medium.jpg",
-      "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-06",
-       "time": "2026-12-06 14:39",
-       "place": "Boise River at S. Eckert Bridge and Barber Dam",
-       "lat": 43.5651111,
-       "lng": -116.1319223,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415610571",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-05",
-       "time": "2026-12-05 13:14",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415319191",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-05",
-       "time": "2026-12-05 13:14",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415321626",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "osprey",
-     "latest": "2026-12-06",
-     "first_flagged": "2026-12-03"
     },
     {
      "taxon_id": null,
@@ -980,7 +1048,7 @@
        "lng": -116.1426544,
        "count": 2,
        "url": "https://ebird.org/checklist/S415553469",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1013,7 +1081,7 @@
        "lng": -116.1426544,
        "count": 1,
        "url": "https://ebird.org/checklist/S414655102",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       }
      ],
      "code": "savspa",
@@ -1217,67 +1285,11 @@
        "count": 2,
        "url": "https://ebird.org/checklist/S414433477",
        "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-29",
-       "time": "2026-11-29 09:33",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414091913",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-11-29",
-       "time": "2026-11-29 09:33",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414091913",
-       "quality": "confirmed"
       }
      ],
      "code": "casfin",
      "latest": "2026-12-01",
      "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Actitis macularius",
-     "common": "Spotted Sandpiper",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46532647/medium.jpg",
-      "attribution": "(c) Jason Headley, some rights reserved (CC BY-NC), uploaded by Jason Headley",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-11-28",
-       "time": "2026-11-28 15:09",
-       "place": "Intermountain Bird Observatory Diane Moore Nature Center",
-       "lat": 43.5427738,
-       "lng": -116.0973144,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S413867273",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "sposan",
-     "latest": "2026-11-28",
-     "first_flagged": "2026-11-28"
     }
    ]
   }
