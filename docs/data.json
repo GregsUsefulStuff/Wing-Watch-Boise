@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-14T19:39:05+00:00",
+ "generated": "2026-12-15T23:27:05+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -27,6 +27,73 @@
    "emoji": "🐦",
    "recent_species_total": 44,
    "items": [
+    {
+     "taxon_id": null,
+     "sci": "Mareca penelope",
+     "common": "Eurasian Wigeon",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476073225/medium.jpg",
+      "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-15",
+       "time": "2026-12-15 09:41",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417341847",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-08",
+       "time": "2026-12-08 15:37",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415986720",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 15:12",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414832998",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 15:12",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414832998",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "eurwig",
+     "latest": "2026-12-15",
+     "first_flagged": "2026-11-25"
+    },
     {
      "taxon_id": null,
      "sci": "Strix varia",
@@ -45,6 +112,83 @@
       "license": "cc-by-nc"
      },
      "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-14",
+       "time": "2026-12-14 17:18",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417227945",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-14",
+       "time": "2026-12-14 14:27",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417213877",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-14",
+       "time": "2026-12-14 14:00",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417213066",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-14",
+       "time": "2026-12-14 14:00",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417213066",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-14",
+       "time": "2026-12-14 14:00",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417213066",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-14",
+       "time": "2026-12-14 11:29",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417229499",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-14",
+       "time": "2026-12-14 11:29",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417247609",
+       "quality": "unreviewed"
+      },
       {
        "source": "ebird",
        "date": "2026-12-14",
@@ -144,7 +288,7 @@
        "lng": -116.2247446,
        "count": 4,
        "url": "https://ebird.org/checklist/S417031507",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -155,7 +299,7 @@
        "lng": -116.2247446,
        "count": 4,
        "url": "https://ebird.org/checklist/S417031507",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -166,7 +310,7 @@
        "lng": -116.2247446,
        "count": 4,
        "url": "https://ebird.org/checklist/S417031507",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -177,7 +321,7 @@
        "lng": -116.2247446,
        "count": 4,
        "url": "https://ebird.org/checklist/S417031507",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -188,7 +332,7 @@
        "lng": -116.2247446,
        "count": 1,
        "url": "https://ebird.org/checklist/S416971282",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -343,7 +487,7 @@
        "lat": 43.5427738,
        "lng": -116.0973144,
        "count": 1,
-       "url": "https://ebird.org/checklist/S416759186",
+       "url": "https://ebird.org/checklist/S416736754",
        "quality": "confirmed"
       },
       {
@@ -354,7 +498,7 @@
        "lat": 43.5427738,
        "lng": -116.0973144,
        "count": 1,
-       "url": "https://ebird.org/checklist/S416736754",
+       "url": "https://ebird.org/checklist/S416759186",
        "quality": "confirmed"
       }
      ],
@@ -399,7 +543,7 @@
        "lat": 43.6085968,
        "lng": -116.2309755,
        "count": 1,
-       "url": "https://ebird.org/checklist/S416135378",
+       "url": "https://ebird.org/checklist/S416135227",
        "quality": "confirmed"
       },
       {
@@ -410,7 +554,7 @@
        "lat": 43.6085968,
        "lng": -116.2309755,
        "count": 1,
-       "url": "https://ebird.org/checklist/S416135227",
+       "url": "https://ebird.org/checklist/S416135378",
        "quality": "confirmed"
       },
       {
@@ -665,30 +809,19 @@
        "lat": 43.614321,
        "lng": -116.2247446,
        "count": 1,
-       "url": "https://ebird.org/checklist/S414634989",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-02",
-       "time": "2026-12-02 12:05",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415506073",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-02",
-       "time": "2026-12-02 12:05",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
        "url": "https://ebird.org/checklist/S414634986",
-       "quality": "unreviewed"
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-02",
+       "time": "2026-12-02 12:05",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414634989",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -699,7 +832,18 @@
        "lng": -116.2247446,
        "count": 1,
        "url": "https://ebird.org/checklist/S414640866",
-       "quality": "unreviewed"
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-02",
+       "time": "2026-12-02 12:05",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415506073",
+       "quality": "confirmed"
       }
      ],
      "code": "reshaw",
@@ -838,62 +982,6 @@
      "code": "rebsap",
      "latest": "2026-12-10",
      "first_flagged": "2026-12-09"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Mareca penelope",
-     "common": "Eurasian Wigeon",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476073225/medium.jpg",
-      "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 15:37",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415986720",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 15:12",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414832998",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 15:12",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414832998",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "eurwig",
-     "latest": "2026-12-08",
-     "first_flagged": "2026-11-25"
     },
     {
      "taxon_id": null,
@@ -1102,51 +1190,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Mergus serrator",
-     "common": "Red-breasted Merganser",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30683519/medium.jpg",
-      "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 11:28",
-       "place": "Lucky Peak SP--Spring Shores Marina Unit",
-       "lat": 43.5935242,
-       "lng": -115.9786534,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414830443",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 11:28",
-       "place": "Lucky Peak SP--Spring Shores Marina Unit",
-       "lat": 43.5935242,
-       "lng": -115.9786534,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414830443",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "rebmer",
-     "latest": "2026-12-03",
-     "first_flagged": "2026-12-04"
-    },
-    {
-     "taxon_id": null,
      "sci": "Aechmophorus occidentalis",
      "common": "Western Grebe",
      "flags": [
@@ -1203,6 +1246,51 @@
     },
     {
      "taxon_id": null,
+     "sci": "Mergus serrator",
+     "common": "Red-breasted Merganser",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30683519/medium.jpg",
+      "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 11:28",
+       "place": "Lucky Peak SP--Spring Shores Marina Unit",
+       "lat": 43.5935242,
+       "lng": -115.9786534,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414830443",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 11:28",
+       "place": "Lucky Peak SP--Spring Shores Marina Unit",
+       "lat": 43.5935242,
+       "lng": -115.9786534,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414830443",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "rebmer",
+     "latest": "2026-12-03",
+     "first_flagged": "2026-12-04"
+    },
+    {
+     "taxon_id": null,
      "sci": "Aechmophorus clarkii",
      "common": "Clark's Grebe",
      "flags": [
@@ -1234,40 +1322,6 @@
      "code": "clagre",
      "latest": "2026-12-03",
      "first_flagged": "2026-12-04"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Haemorhous cassinii",
-     "common": "Cassin's Finch",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/225768/medium.jpg",
-      "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-01",
-       "time": "2026-12-01 10:16",
-       "place": "Kathryn Albertson Park, Boise US-ID (43.6151,-116.2279)",
-       "lat": 43.615062,
-       "lng": -116.227864,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S414433477",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "casfin",
-     "latest": "2026-12-01",
-     "first_flagged": "2026-11-25"
     }
    ]
   }
