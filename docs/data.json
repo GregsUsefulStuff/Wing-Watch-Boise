@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-16T22:39:53+00:00",
+ "generated": "2026-12-17T10:05:11+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,8 +25,86 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 44,
+   "recent_species_total": 42,
    "items": [
+    {
+     "taxon_id": null,
+     "sci": "Mareca penelope",
+     "common": "Eurasian Wigeon",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476073225/medium.jpg",
+      "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 15:54",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": null,
+       "url": "https://ebird.org/checklist/S417580731",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-15",
+       "time": "2026-12-15 09:41",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417341847",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-08",
+       "time": "2026-12-08 15:37",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415986720",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 15:12",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414832998",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-03",
+       "time": "2026-12-03 15:12",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S414832998",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "eurwig",
+     "latest": "2026-12-16",
+     "first_flagged": "2026-11-25"
+    },
     {
      "taxon_id": null,
      "sci": "Sphyrapicus ruber",
@@ -130,7 +208,7 @@
        "lat": 43.6085968,
        "lng": -116.2309755,
        "count": 1,
-       "url": "https://ebird.org/checklist/S416135378",
+       "url": "https://ebird.org/checklist/S416135227",
        "quality": "unreviewed"
       },
       {
@@ -141,7 +219,7 @@
        "lat": 43.6085968,
        "lng": -116.2309755,
        "count": 1,
-       "url": "https://ebird.org/checklist/S416135227",
+       "url": "https://ebird.org/checklist/S416135378",
        "quality": "unreviewed"
       },
       {
@@ -187,7 +265,7 @@
        "lng": -116.2309755,
        "count": 1,
        "url": "https://ebird.org/checklist/S417536474",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -198,7 +276,7 @@
        "lng": -116.2309755,
        "count": 1,
        "url": "https://ebird.org/checklist/S417536474",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -219,7 +297,7 @@
        "lat": 43.6085968,
        "lng": -116.2309755,
        "count": 1,
-       "url": "https://ebird.org/checklist/S416135378",
+       "url": "https://ebird.org/checklist/S416135227",
        "quality": "confirmed"
       },
       {
@@ -230,7 +308,7 @@
        "lat": 43.6085968,
        "lng": -116.2309755,
        "count": 1,
-       "url": "https://ebird.org/checklist/S416135227",
+       "url": "https://ebird.org/checklist/S416135378",
        "quality": "confirmed"
       },
       {
@@ -295,62 +373,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Cyanocitta cristata",
-     "common": "Blue Jay",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530721418/medium.jpg",
-      "attribution": "(c) Judy Gallagher, some rights reserved (CC BY)",
-      "license": "cc-by"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 08:48",
-       "place": "River",
-       "lat": 43.581062,
-       "lng": -116.157978,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417522175",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-07",
-       "time": "2026-12-07 14:11",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415793338",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-05",
-       "time": "2026-12-05 08:36",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415234452",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "blujay",
-     "latest": "2026-12-16",
-     "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
      "sci": "Dryocopus pileatus",
      "common": "Pileated Woodpecker",
      "flags": [
@@ -376,7 +398,7 @@
        "lng": -116.157978,
        "count": 1,
        "url": "https://ebird.org/checklist/S417522175",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -398,7 +420,7 @@
        "lng": -116.157978,
        "count": 1,
        "url": "https://ebird.org/checklist/S416283366",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -451,8 +473,8 @@
     },
     {
      "taxon_id": null,
-     "sci": "Mareca penelope",
-     "common": "Eurasian Wigeon",
+     "sci": "Cyanocitta cristata",
+     "common": "Blue Jay",
      "flags": [
       "notable"
      ],
@@ -462,58 +484,47 @@
       "ebird"
      ],
      "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476073225/medium.jpg",
-      "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab",
-      "license": "cc-by-nc"
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530721418/medium.jpg",
+      "attribution": "(c) Judy Gallagher, some rights reserved (CC BY)",
+      "license": "cc-by"
      },
      "sightings": [
       {
        "source": "ebird",
-       "date": "2026-12-15",
-       "time": "2026-12-15 09:41",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
+       "date": "2026-12-16",
+       "time": "2026-12-16 08:48",
+       "place": "River",
+       "lat": 43.581062,
+       "lng": -116.157978,
        "count": 1,
-       "url": "https://ebird.org/checklist/S417341847",
+       "url": "https://ebird.org/checklist/S417522175",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-07",
+       "time": "2026-12-07 14:11",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415793338",
        "quality": "confirmed"
       },
       {
        "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 15:37",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
+       "date": "2026-12-05",
+       "time": "2026-12-05 08:36",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
        "count": 1,
-       "url": "https://ebird.org/checklist/S415986720",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 15:12",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414832998",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 15:12",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414832998",
+       "url": "https://ebird.org/checklist/S415234452",
        "quality": "confirmed"
       }
      ],
-     "code": "eurwig",
-     "latest": "2026-12-15",
+     "code": "blujay",
+     "latest": "2026-12-16",
      "first_flagged": "2026-11-25"
     },
     {
