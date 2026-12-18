@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-18T09:50:25+00:00",
+ "generated": "2026-12-18T19:50:37+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,7 +25,7 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 37,
+   "recent_species_total": 40,
    "items": [
     {
      "taxon_id": null,
@@ -45,6 +45,17 @@
       "license": "cc-by"
      },
      "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-18",
+       "time": "2026-12-18 11:35",
+       "place": "2600 South Swallowtail Lane, Boise, Idaho, US (43.58, -116.157)",
+       "lat": 43.580323,
+       "lng": -116.1569285,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417886822",
+       "quality": "unreviewed"
+      },
       {
        "source": "ebird",
        "date": "2026-12-17",
@@ -113,7 +124,7 @@
       }
      ],
      "code": "blujay",
-     "latest": "2026-12-17",
+     "latest": "2026-12-18",
      "first_flagged": "2026-11-25"
     },
     {
