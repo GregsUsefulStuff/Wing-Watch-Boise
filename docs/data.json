@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-17T19:47:32+00:00",
+ "generated": "2026-12-18T09:50:25+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,7 +25,7 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 42,
+   "recent_species_total": 37,
    "items": [
     {
      "taxon_id": null,
@@ -48,12 +48,34 @@
       {
        "source": "ebird",
        "date": "2026-12-17",
+       "time": "2026-12-17 13:17",
+       "place": "1477 E Seaside Ct",
+       "lat": 43.5778,
+       "lng": -116.1646,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S417716839",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-17",
        "time": "2026-12-17 11:47",
        "place": "2405 S Royal Meadows Dr, Nampa US-ID 43.54553, -116.52524",
        "lat": 43.545532,
        "lng": -116.525241,
        "count": 1,
        "url": "https://ebird.org/checklist/S417701984",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 08:48",
+       "place": "River",
+       "lat": 43.581062,
+       "lng": -116.157978,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417522175",
        "quality": "unreviewed"
       },
       {
@@ -91,6 +113,40 @@
       }
      ],
      "code": "blujay",
+     "latest": "2026-12-17",
+     "first_flagged": "2026-11-25"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Haemorhous cassinii",
+     "common": "Cassin's Finch",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/225768/medium.jpg",
+      "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-17",
+       "time": "2026-12-17 10:04",
+       "place": "Home",
+       "lat": 43.7115401,
+       "lng": -116.3180134,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417717696",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "casfin",
      "latest": "2026-12-17",
      "first_flagged": "2026-11-25"
     },
@@ -143,28 +199,6 @@
        "lng": -116.3466768,
        "count": 1,
        "url": "https://ebird.org/checklist/S415986720",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 15:12",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414832998",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-03",
-       "time": "2026-12-03 15:12",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S414832998",
        "quality": "confirmed"
       }
      ],
@@ -456,6 +490,17 @@
       "license": "cc-by-sa"
      },
      "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 08:48",
+       "place": "River",
+       "lat": 43.581062,
+       "lng": -116.157978,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417522175",
+       "quality": "confirmed"
+      },
       {
        "source": "ebird",
        "date": "2026-12-16",
@@ -786,7 +831,7 @@
        "lat": 43.614321,
        "lng": -116.2247446,
        "count": 2,
-       "url": "https://ebird.org/checklist/S416795849",
+       "url": "https://ebird.org/checklist/S416744450",
        "quality": "confirmed"
       },
       {
@@ -797,7 +842,7 @@
        "lat": 43.614321,
        "lng": -116.2247446,
        "count": 2,
-       "url": "https://ebird.org/checklist/S416744450",
+       "url": "https://ebird.org/checklist/S416795849",
        "quality": "confirmed"
       },
       {
@@ -931,7 +976,7 @@
        "lat": 43.5427738,
        "lng": -116.0973144,
        "count": 1,
-       "url": "https://ebird.org/checklist/S416759186",
+       "url": "https://ebird.org/checklist/S416736754",
        "quality": "confirmed"
       },
       {
@@ -942,7 +987,7 @@
        "lat": 43.5427738,
        "lng": -116.0973144,
        "count": 1,
-       "url": "https://ebird.org/checklist/S416736754",
+       "url": "https://ebird.org/checklist/S416759186",
        "quality": "confirmed"
       }
      ],
