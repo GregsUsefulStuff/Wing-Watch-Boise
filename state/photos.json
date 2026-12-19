@@ -156,5 +156,10 @@
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467051457/medium.jpg",
   "attribution": "(c) Miguel A Mejias, PhD., some rights reserved (CC BY-NC), uploaded by Miguel A Mejias, PhD.",
   "license": "cc-by-nc"
+ },
+ "spatula discors": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286292345/medium.jpeg",
+  "attribution": "(c) Ed O'Connor, some rights reserved (CC BY-NC), uploaded by Ed O'Connor",
+  "license": "cc-by-nc"
  }
 }

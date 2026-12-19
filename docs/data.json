@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-19T09:25:39+00:00",
+ "generated": "2026-12-19T19:10:14+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -27,6 +27,40 @@
    "emoji": "🐦",
    "recent_species_total": 43,
    "items": [
+    {
+     "taxon_id": null,
+     "sci": "Spatula discors",
+     "common": "Blue-winged Teal",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286292345/medium.jpeg",
+      "attribution": "(c) Ed O'Connor, some rights reserved (CC BY-NC), uploaded by Ed O'Connor",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-19",
+       "time": "2026-12-19 09:02",
+       "place": "9490 Lincoln Road, Caldwell, Idaho, US (43.676, -116.583)",
+       "lat": 43.6760771,
+       "lng": -116.5833181,
+       "count": 5,
+       "url": "https://ebird.org/checklist/S418091762",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "buwtea",
+     "latest": "2026-12-19",
+     "first_flagged": "2026-12-19"
+    },
     {
      "taxon_id": null,
      "sci": "Sphyrapicus nuchalis",
@@ -242,17 +276,6 @@
        "lng": -116.2247446,
        "count": 1,
        "url": "https://ebird.org/checklist/S415793338",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-05",
-       "time": "2026-12-05 08:36",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415234452",
        "quality": "confirmed"
       }
      ],
@@ -933,28 +956,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S415610571",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-05",
-       "time": "2026-12-05 13:14",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415319191",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-05",
-       "time": "2026-12-05 13:14",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415321626",
-       "quality": "unreviewed"
       }
      ],
      "code": "osprey",
