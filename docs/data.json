@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-18T19:50:37+00:00",
+ "generated": "2026-12-19T09:25:39+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,8 +25,141 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 40,
+   "recent_species_total": 43,
    "items": [
+    {
+     "taxon_id": null,
+     "sci": "Sphyrapicus nuchalis",
+     "common": "Red-naped Sapsucker",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26994711/medium.jpeg",
+      "attribution": "(c) guyincognito, some rights reserved (CC BY-NC), uploaded by guyincognito",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-18",
+       "time": "2026-12-18 13:13",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417963997",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-18",
+       "time": "2026-12-18 13:13",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417963997",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-18",
+       "time": "2026-12-18 13:13",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417963997",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 11:54",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417536474",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 11:54",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417536474",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-12",
+       "time": "2026-12-12 08:24",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416689080",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-09",
+       "time": "2026-12-09 08:31",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416135227",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-09",
+       "time": "2026-12-09 08:31",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416135378",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-08",
+       "time": "2026-12-08 12:39",
+       "place": "Home",
+       "lat": 43.6986008,
+       "lng": -116.3274078,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415960091",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-08",
+       "time": "2026-12-08 12:39",
+       "place": "Home",
+       "lat": 43.6986008,
+       "lng": -116.3274078,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415960091",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "rensap",
+     "latest": "2026-12-18",
+     "first_flagged": "2026-11-25"
+    },
     {
      "taxon_id": null,
      "sci": "Cyanocitta cristata",
@@ -54,7 +187,7 @@
        "lng": -116.1569285,
        "count": 1,
        "url": "https://ebird.org/checklist/S417886822",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -76,7 +209,7 @@
        "lng": -116.525241,
        "count": 1,
        "url": "https://ebird.org/checklist/S417701984",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -87,7 +220,7 @@
        "lng": -116.157978,
        "count": 1,
        "url": "https://ebird.org/checklist/S417522175",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -98,7 +231,7 @@
        "lng": -116.157978,
        "count": 1,
        "url": "https://ebird.org/checklist/S417522175",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -154,7 +287,7 @@
        "lng": -116.3180134,
        "count": 1,
        "url": "https://ebird.org/checklist/S417717696",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       }
      ],
      "code": "casfin",
@@ -188,7 +321,7 @@
        "lng": -116.3466768,
        "count": null,
        "url": "https://ebird.org/checklist/S417580731",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -349,139 +482,6 @@
      "code": "rebsap",
      "latest": "2026-12-16",
      "first_flagged": "2026-12-09"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Sphyrapicus nuchalis",
-     "common": "Red-naped Sapsucker",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26994711/medium.jpeg",
-      "attribution": "(c) guyincognito, some rights reserved (CC BY-NC), uploaded by guyincognito",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 11:54",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417536474",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 11:54",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417536474",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 08:24",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416689080",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-09",
-       "time": "2026-12-09 08:31",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416135227",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-09",
-       "time": "2026-12-09 08:31",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416135378",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 12:39",
-       "place": "Home",
-       "lat": 43.6986008,
-       "lng": -116.3274078,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415960091",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 12:39",
-       "place": "Home",
-       "lat": 43.6986008,
-       "lng": -116.3274078,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415960091",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 12:39",
-       "place": "Home",
-       "lat": 43.6986008,
-       "lng": -116.3274078,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415960091",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 12:39",
-       "place": "Home",
-       "lat": 43.6986008,
-       "lng": -116.3274078,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415960091",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 12:39",
-       "place": "Home",
-       "lat": 43.6986008,
-       "lng": -116.3274078,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415960091",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "rensap",
-     "latest": "2026-12-16",
-     "first_flagged": "2026-11-25"
     },
     {
      "taxon_id": null,
