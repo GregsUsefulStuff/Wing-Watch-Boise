@@ -161,5 +161,10 @@
   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286292345/medium.jpeg",
   "attribution": "(c) Ed O'Connor, some rights reserved (CC BY-NC), uploaded by Ed O'Connor",
   "license": "cc-by-nc"
+ },
+ "salpinctes obsoletus": {
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5824/medium.jpg",
+  "attribution": "(c) Jerry Oldenettel, some rights reserved (CC BY-NC-SA)",
+  "license": "cc-by-nc-sa"
  }
 }
