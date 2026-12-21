@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-21T10:52:31+00:00",
+ "generated": "2026-12-21T22:40:05+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -45,6 +45,17 @@
       "license": "cc-by-nc"
      },
      "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-21",
+       "time": "2026-12-21 11:14",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418723857",
+       "quality": "unreviewed"
+      },
       {
        "source": "ebird",
        "date": "2026-12-20",
@@ -143,56 +154,11 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S417161649",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-13",
-       "time": "2026-12-13 16:07",
-       "place": "Hidden Springs--Path",
-       "lat": 43.7220792,
-       "lng": -116.2475717,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417045051",
-       "quality": "confirmed"
       }
      ],
      "code": "brdowl",
-     "latest": "2026-12-20",
+     "latest": "2026-12-21",
      "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Salpinctes obsoletus",
-     "common": "Rock Wren",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5824/medium.jpg",
-      "attribution": "(c) Jerry Oldenettel, some rights reserved (CC BY-NC-SA)",
-      "license": "cc-by-nc-sa"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-20",
-       "time": "2026-12-20 10:12",
-       "place": "Lucky Peak SP--Spring Shores Marina Unit",
-       "lat": 43.5935242,
-       "lng": -115.9786534,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418422715",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "rocwre",
-     "latest": "2026-12-20",
-     "first_flagged": "2026-12-20"
     },
     {
      "taxon_id": null,
@@ -212,6 +178,17 @@
       "license": "cc-by-nc"
      },
      "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-21",
+       "time": "2026-12-21 09:58",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 5,
+       "url": "https://ebird.org/checklist/S418706033",
+       "quality": "unreviewed"
+      },
       {
        "source": "ebird",
        "date": "2026-12-20",
@@ -310,22 +287,134 @@
        "count": 2,
        "url": "https://ebird.org/checklist/S416795849",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-09",
-       "time": "2026-12-09 09:50",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416121039",
-       "quality": "confirmed"
       }
      ],
      "code": "purfin",
-     "latest": "2026-12-20",
+     "latest": "2026-12-21",
      "first_flagged": "2026-11-25"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Dryocopus pileatus",
+     "common": "Pileated Woodpecker",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168915535/medium.jpg",
+      "attribution": "(c) Joshlaymon, some rights reserved (CC BY-SA)",
+      "license": "cc-by-sa"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-21",
+       "time": "2026-12-21 09:22",
+       "place": "Kristin Armstrong Municipal Park",
+       "lat": 43.6022542,
+       "lng": -116.1838508,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418669224",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 08:48",
+       "place": "River",
+       "lat": 43.581062,
+       "lng": -116.157978,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417522175",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 08:48",
+       "place": "River",
+       "lat": 43.581062,
+       "lng": -116.157978,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417522175",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-11",
+       "time": "2026-12-11 14:59",
+       "place": "Barber Park",
+       "lat": 43.5674381,
+       "lng": -116.1348224,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416536799",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-10",
+       "time": "2026-12-10 07:58",
+       "place": "River",
+       "lat": 43.581062,
+       "lng": -116.157978,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S416283366",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-08",
+       "time": "2026-12-08 08:30",
+       "place": "Barber Park",
+       "lat": 43.5674381,
+       "lng": -116.1348224,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S415988926",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "pilwoo",
+     "latest": "2026-12-21",
+     "first_flagged": "2026-11-25"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Salpinctes obsoletus",
+     "common": "Rock Wren",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5824/medium.jpg",
+      "attribution": "(c) Jerry Oldenettel, some rights reserved (CC BY-NC-SA)",
+      "license": "cc-by-nc-sa"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-20",
+       "time": "2026-12-20 10:12",
+       "place": "Lucky Peak SP--Spring Shores Marina Unit",
+       "lat": 43.5935242,
+       "lng": -115.9786534,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418422715",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "rocwre",
+     "latest": "2026-12-20",
+     "first_flagged": "2026-12-20"
     },
     {
      "taxon_id": null,
@@ -633,17 +722,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S417522175",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-07",
-       "time": "2026-12-07 14:11",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415793338",
-       "quality": "confirmed"
       }
      ],
      "code": "blujay",
@@ -816,117 +894,6 @@
      "code": "rebsap",
      "latest": "2026-12-16",
      "first_flagged": "2026-12-09"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Dryocopus pileatus",
-     "common": "Pileated Woodpecker",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168915535/medium.jpg",
-      "attribution": "(c) Joshlaymon, some rights reserved (CC BY-SA)",
-      "license": "cc-by-sa"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 08:48",
-       "place": "River",
-       "lat": 43.581062,
-       "lng": -116.157978,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417522175",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 08:48",
-       "place": "River",
-       "lat": 43.581062,
-       "lng": -116.157978,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417522175",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-11",
-       "time": "2026-12-11 14:59",
-       "place": "Barber Park",
-       "lat": 43.5674381,
-       "lng": -116.1348224,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416536799",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-10",
-       "time": "2026-12-10 07:58",
-       "place": "River",
-       "lat": 43.581062,
-       "lng": -116.157978,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416283366",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 08:30",
-       "place": "Barber Park",
-       "lat": 43.5674381,
-       "lng": -116.1348224,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415988926",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-07",
-       "time": "2026-12-07 08:20",
-       "place": "Boise River Greenbelt at Parkcenter Bridge Pond Mile SE 4",
-       "lat": 43.5753621,
-       "lng": -116.1520797,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415810172",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-07",
-       "time": "2026-12-07 08:20",
-       "place": "Boise River Greenbelt at Parkcenter Bridge Pond Mile SE 4",
-       "lat": 43.5753621,
-       "lng": -116.1520797,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415810172",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-07",
-       "time": "2026-12-07 08:20",
-       "place": "Boise River Greenbelt at Parkcenter Bridge Pond Mile SE 4",
-       "lat": 43.5753621,
-       "lng": -116.1520797,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415810172",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "pilwoo",
-     "latest": "2026-12-16",
-     "first_flagged": "2026-11-25"
     },
     {
      "taxon_id": null,
