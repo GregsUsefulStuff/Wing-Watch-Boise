@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-22T10:29:23+00:00",
+ "generated": "2026-12-22T20:53:35+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -47,6 +47,28 @@
      "sightings": [
       {
        "source": "ebird",
+       "date": "2026-12-22",
+       "time": "2026-12-22 10:55",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418932207",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-22",
+       "time": "2026-12-22 10:55",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418932207",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
        "date": "2026-12-21",
        "time": "2026-12-21 14:41",
        "place": "Hidden Springs--Path",
@@ -54,110 +76,177 @@
        "lng": -116.2475717,
        "count": 1,
        "url": "https://ebird.org/checklist/S418741278",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
        "date": "2026-12-21",
-       "time": "2026-12-21 11:14",
+       "time": "2026-12-21 14:41",
        "place": "Hidden Springs--Path",
        "lat": 43.7220792,
        "lng": -116.2475717,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418723857",
-       "quality": "unreviewed"
+       "url": "https://ebird.org/checklist/S418741278",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
        "date": "2026-12-21",
-       "time": "2026-12-21 11:14",
+       "time": "2026-12-21 14:41",
        "place": "Hidden Springs--Path",
        "lat": 43.7220792,
        "lng": -116.2475717,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418723857",
-       "quality": "unreviewed"
+       "url": "https://ebird.org/checklist/S418741278",
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
        "date": "2026-12-21",
-       "time": "2026-12-21 11:14",
+       "time": "2026-12-21 14:41",
        "place": "Hidden Springs--Path",
        "lat": 43.7220792,
        "lng": -116.2475717,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418723857",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-20",
-       "time": "2026-12-20 15:22",
-       "place": "Hidden Springs--Path",
-       "lat": 43.7220792,
-       "lng": -116.2475717,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418536117",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-14",
-       "time": "2026-12-14 17:18",
-       "place": "Hidden Springs--Path",
-       "lat": 43.7220792,
-       "lng": -116.2475717,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417227945",
+       "url": "https://ebird.org/checklist/S418741278",
        "quality": "confirmed"
       },
       {
        "source": "ebird",
-       "date": "2026-12-14",
-       "time": "2026-12-14 14:27",
+       "date": "2026-12-21",
+       "time": "2026-12-21 14:41",
        "place": "Hidden Springs--Path",
        "lat": 43.7220792,
        "lng": -116.2475717,
        "count": 1,
-       "url": "https://ebird.org/checklist/S417213877",
+       "url": "https://ebird.org/checklist/S418741278",
        "quality": "confirmed"
       },
       {
        "source": "ebird",
-       "date": "2026-12-14",
-       "time": "2026-12-14 14:00",
+       "date": "2026-12-21",
+       "time": "2026-12-21 14:41",
        "place": "Hidden Springs--Path",
        "lat": 43.7220792,
        "lng": -116.2475717,
        "count": 1,
-       "url": "https://ebird.org/checklist/S417213066",
+       "url": "https://ebird.org/checklist/S418741278",
        "quality": "confirmed"
       },
       {
        "source": "ebird",
-       "date": "2026-12-14",
-       "time": "2026-12-14 14:00",
+       "date": "2026-12-21",
+       "time": "2026-12-21 14:41",
        "place": "Hidden Springs--Path",
        "lat": 43.7220792,
        "lng": -116.2475717,
        "count": 1,
-       "url": "https://ebird.org/checklist/S417213066",
+       "url": "https://ebird.org/checklist/S418741278",
        "quality": "confirmed"
       },
       {
        "source": "ebird",
-       "date": "2026-12-14",
-       "time": "2026-12-14 14:00",
+       "date": "2026-12-21",
+       "time": "2026-12-21 14:41",
        "place": "Hidden Springs--Path",
        "lat": 43.7220792,
        "lng": -116.2475717,
        "count": 1,
-       "url": "https://ebird.org/checklist/S417213066",
+       "url": "https://ebird.org/checklist/S418741278",
        "quality": "confirmed"
       }
      ],
      "code": "brdowl",
-     "latest": "2026-12-21",
+     "latest": "2026-12-22",
+     "first_flagged": "2026-11-25"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Cyanocitta cristata",
+     "common": "Blue Jay",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530721418/medium.jpg",
+      "attribution": "(c) Judy Gallagher, some rights reserved (CC BY)",
+      "license": "cc-by"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-22",
+       "time": "2026-12-22 09:30",
+       "place": "1477 E Seaside Ct",
+       "lat": 43.5778,
+       "lng": -116.1646,
+       "count": 5,
+       "url": "https://ebird.org/checklist/S418904546",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-18",
+       "time": "2026-12-18 11:35",
+       "place": "2600 South Swallowtail Lane, Boise, Idaho, US (43.58, -116.157)",
+       "lat": 43.580323,
+       "lng": -116.1569285,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417886822",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-17",
+       "time": "2026-12-17 13:17",
+       "place": "1477 E Seaside Ct",
+       "lat": 43.5778,
+       "lng": -116.1646,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S417716839",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-17",
+       "time": "2026-12-17 11:47",
+       "place": "2405 S Royal Meadows Dr, Nampa US-ID 43.54553, -116.52524",
+       "lat": 43.545532,
+       "lng": -116.525241,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417701984",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 08:48",
+       "place": "River",
+       "lat": 43.581062,
+       "lng": -116.157978,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417522175",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 08:48",
+       "place": "River",
+       "lat": 43.581062,
+       "lng": -116.157978,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417522175",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "blujay",
+     "latest": "2026-12-22",
      "first_flagged": "2026-11-25"
     },
     {
@@ -180,6 +269,17 @@
      "sightings": [
       {
        "source": "ebird",
+       "date": "2026-12-22",
+       "time": "2026-12-22 08:34",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": null,
+       "url": "https://ebird.org/checklist/S418898958",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
        "date": "2026-12-21",
        "time": "2026-12-21 09:58",
        "place": "Kathryn Albertson Park",
@@ -187,7 +287,7 @@
        "lng": -116.2247446,
        "count": 5,
        "url": "https://ebird.org/checklist/S418706033",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -276,21 +376,10 @@
        "count": 2,
        "url": "https://ebird.org/checklist/S416744450",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 11:15",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S416795849",
-       "quality": "confirmed"
       }
      ],
      "code": "purfin",
-     "latest": "2026-12-21",
+     "latest": "2026-12-22",
      "first_flagged": "2026-11-25"
     },
     {
@@ -320,7 +409,7 @@
        "lng": -116.1838508,
        "count": 1,
        "url": "https://ebird.org/checklist/S418669224",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -364,17 +453,6 @@
        "lng": -116.157978,
        "count": 1,
        "url": "https://ebird.org/checklist/S416283366",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 08:30",
-       "place": "Barber Park",
-       "lat": 43.5674381,
-       "lng": -116.1348224,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415988926",
        "quality": "confirmed"
       }
      ],
@@ -465,17 +543,6 @@
        "lng": -116.3466768,
        "count": 1,
        "url": "https://ebird.org/checklist/S417341847",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 15:37",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415986720",
        "quality": "confirmed"
       }
      ],
@@ -622,109 +689,9 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S416135378",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 12:39",
-       "place": "Home",
-       "lat": 43.6986008,
-       "lng": -116.3274078,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415960091",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 12:39",
-       "place": "Home",
-       "lat": 43.6986008,
-       "lng": -116.3274078,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415960091",
-       "quality": "confirmed"
       }
      ],
      "code": "rensap",
-     "latest": "2026-12-18",
-     "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Cyanocitta cristata",
-     "common": "Blue Jay",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530721418/medium.jpg",
-      "attribution": "(c) Judy Gallagher, some rights reserved (CC BY)",
-      "license": "cc-by"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-18",
-       "time": "2026-12-18 11:35",
-       "place": "2600 South Swallowtail Lane, Boise, Idaho, US (43.58, -116.157)",
-       "lat": 43.580323,
-       "lng": -116.1569285,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417886822",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 13:17",
-       "place": "1477 E Seaside Ct",
-       "lat": 43.5778,
-       "lng": -116.1646,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S417716839",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 11:47",
-       "place": "2405 S Royal Meadows Dr, Nampa US-ID 43.54553, -116.52524",
-       "lat": 43.545532,
-       "lng": -116.525241,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417701984",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 08:48",
-       "place": "River",
-       "lat": 43.581062,
-       "lng": -116.157978,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417522175",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 08:48",
-       "place": "River",
-       "lat": 43.581062,
-       "lng": -116.157978,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417522175",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "blujay",
      "latest": "2026-12-18",
      "first_flagged": "2026-11-25"
     },
@@ -877,17 +844,6 @@
        "lng": -116.2309755,
        "count": 1,
        "url": "https://ebird.org/checklist/S416135378",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-08",
-       "time": "2026-12-08 12:26",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S415987287",
        "quality": "unreviewed"
       }
      ],
