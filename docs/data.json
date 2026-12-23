@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-22T20:53:35+00:00",
+ "generated": "2026-12-23T10:25:33+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -48,6 +48,17 @@
       {
        "source": "ebird",
        "date": "2026-12-22",
+       "time": "2026-12-22 14:30",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418997676",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-22",
        "time": "2026-12-22 10:55",
        "place": "Hidden Springs--Path",
        "lat": 43.7220792,
@@ -69,25 +80,14 @@
       },
       {
        "source": "ebird",
-       "date": "2026-12-21",
-       "time": "2026-12-21 14:41",
+       "date": "2026-12-22",
+       "time": "2026-12-22 10:15",
        "place": "Hidden Springs--Path",
        "lat": 43.7220792,
        "lng": -116.2475717,
        "count": 1,
-       "url": "https://ebird.org/checklist/S418741278",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-21",
-       "time": "2026-12-21 14:41",
-       "place": "Hidden Springs--Path",
-       "lat": 43.7220792,
-       "lng": -116.2475717,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418741278",
-       "quality": "confirmed"
+       "url": "https://ebird.org/checklist/S418992182",
+       "quality": "unreviewed"
       },
       {
        "source": "ebird",
@@ -162,95 +162,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Cyanocitta cristata",
-     "common": "Blue Jay",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530721418/medium.jpg",
-      "attribution": "(c) Judy Gallagher, some rights reserved (CC BY)",
-      "license": "cc-by"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-22",
-       "time": "2026-12-22 09:30",
-       "place": "1477 E Seaside Ct",
-       "lat": 43.5778,
-       "lng": -116.1646,
-       "count": 5,
-       "url": "https://ebird.org/checklist/S418904546",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-18",
-       "time": "2026-12-18 11:35",
-       "place": "2600 South Swallowtail Lane, Boise, Idaho, US (43.58, -116.157)",
-       "lat": 43.580323,
-       "lng": -116.1569285,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417886822",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 13:17",
-       "place": "1477 E Seaside Ct",
-       "lat": 43.5778,
-       "lng": -116.1646,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S417716839",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 11:47",
-       "place": "2405 S Royal Meadows Dr, Nampa US-ID 43.54553, -116.52524",
-       "lat": 43.545532,
-       "lng": -116.525241,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417701984",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 08:48",
-       "place": "River",
-       "lat": 43.581062,
-       "lng": -116.157978,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417522175",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 08:48",
-       "place": "River",
-       "lat": 43.581062,
-       "lng": -116.157978,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417522175",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "blujay",
-     "latest": "2026-12-22",
-     "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
      "sci": "Haemorhous purpureus",
      "common": "Purple Finch",
      "flags": [
@@ -267,6 +178,17 @@
       "license": "cc-by-nc"
      },
      "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-22",
+       "time": "2026-12-22 14:09",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S419006925",
+       "quality": "unreviewed"
+      },
       {
        "source": "ebird",
        "date": "2026-12-22",
@@ -365,20 +287,98 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S416971282",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 11:15",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S416744450",
-       "quality": "confirmed"
       }
      ],
      "code": "purfin",
+     "latest": "2026-12-22",
+     "first_flagged": "2026-11-25"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Cyanocitta cristata",
+     "common": "Blue Jay",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530721418/medium.jpg",
+      "attribution": "(c) Judy Gallagher, some rights reserved (CC BY)",
+      "license": "cc-by"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-22",
+       "time": "2026-12-22 09:30",
+       "place": "1477 E Seaside Ct",
+       "lat": 43.5778,
+       "lng": -116.1646,
+       "count": 5,
+       "url": "https://ebird.org/checklist/S418904546",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-18",
+       "time": "2026-12-18 11:35",
+       "place": "2600 South Swallowtail Lane, Boise, Idaho, US (43.58, -116.157)",
+       "lat": 43.580323,
+       "lng": -116.1569285,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417886822",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-17",
+       "time": "2026-12-17 13:17",
+       "place": "1477 E Seaside Ct",
+       "lat": 43.5778,
+       "lng": -116.1646,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S417716839",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-17",
+       "time": "2026-12-17 11:47",
+       "place": "2405 S Royal Meadows Dr, Nampa US-ID 43.54553, -116.52524",
+       "lat": 43.545532,
+       "lng": -116.525241,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417701984",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 08:48",
+       "place": "River",
+       "lat": 43.581062,
+       "lng": -116.157978,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417522175",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 08:48",
+       "place": "River",
+       "lat": 43.581062,
+       "lng": -116.157978,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417522175",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "blujay",
      "latest": "2026-12-22",
      "first_flagged": "2026-11-25"
     },
