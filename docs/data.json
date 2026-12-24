@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-24T10:40:27+00:00",
+ "generated": "2026-12-24T20:42:57+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,7 +25,7 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 45,
+   "recent_species_total": 46,
    "items": [
     {
      "taxon_id": null,
@@ -299,61 +299,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S417536474",
        "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-10",
-       "time": "2026-12-10 10:30",
-       "place": "N. Pierce Park Road (Hiking Trail)",
-       "lat": 43.6849118,
-       "lng": -116.2659502,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416294022",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-10",
-       "time": "2026-12-10 10:30",
-       "place": "N. Pierce Park Road (Hiking Trail)",
-       "lat": 43.6849118,
-       "lng": -116.2659502,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416294022",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-10",
-       "time": "2026-12-10 10:30",
-       "place": "N. Pierce Park Road (Hiking Trail)",
-       "lat": 43.6849118,
-       "lng": -116.2659502,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416294022",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-10",
-       "time": "2026-12-10 10:30",
-       "place": "N. Pierce Park Road (Hiking Trail)",
-       "lat": 43.6849118,
-       "lng": -116.2659502,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416294022",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-10",
-       "time": "2026-12-10 10:30",
-       "place": "N. Pierce Park Road (Hiking Trail)",
-       "lat": 43.6849118,
-       "lng": -116.2659502,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416294022",
-       "quality": "unreviewed"
       }
      ],
      "code": "rebsap",
@@ -431,7 +376,7 @@
        "lng": -116.2247446,
        "count": 1,
        "url": "https://ebird.org/checklist/S418454691",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -442,7 +387,7 @@
        "lng": -116.2247446,
        "count": 1,
        "url": "https://ebird.org/checklist/S418454691",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -688,17 +633,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S416536799",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-10",
-       "time": "2026-12-10 07:58",
-       "place": "River",
-       "lat": 43.581062,
-       "lng": -116.157978,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416283366",
-       "quality": "confirmed"
       }
      ],
      "code": "pilwoo",
@@ -732,7 +666,7 @@
        "lng": -115.9786534,
        "count": 1,
        "url": "https://ebird.org/checklist/S418422715",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       }
      ],
      "code": "rocwre",
@@ -766,7 +700,7 @@
        "lng": -116.3466768,
        "count": 1,
        "url": "https://ebird.org/checklist/S418135373",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
