@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-25T10:47:51+00:00",
+ "generated": "2026-12-25T20:39:12+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -27,6 +27,62 @@
    "emoji": "🐦",
    "recent_species_total": 48,
    "items": [
+    {
+     "taxon_id": null,
+     "sci": "Sphyrapicus ruber",
+     "common": "Red-breasted Sapsucker",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1153/medium.jpg",
+      "attribution": "(c) Doug Greenberg, some rights reserved (CC BY-NC-ND)",
+      "license": "cc-by-nc-nd"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-25",
+       "time": "2026-12-25 11:38",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419631598",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-23",
+       "time": "2026-12-23 10:03",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419146174",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-16",
+       "time": "2026-12-16 11:54",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S417536474",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "rebsap",
+     "latest": "2026-12-25",
+     "first_flagged": "2026-12-09"
+    },
     {
      "taxon_id": null,
      "sci": "Strix varia",
@@ -395,51 +451,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Sphyrapicus ruber",
-     "common": "Red-breasted Sapsucker",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1153/medium.jpg",
-      "attribution": "(c) Doug Greenberg, some rights reserved (CC BY-NC-ND)",
-      "license": "cc-by-nc-nd"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-23",
-       "time": "2026-12-23 10:03",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419146174",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 11:54",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417536474",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "rebsap",
-     "latest": "2026-12-23",
-     "first_flagged": "2026-12-09"
-    },
-    {
-     "taxon_id": null,
      "sci": "Haemorhous purpureus",
      "common": "Purple Finch",
      "flags": [
@@ -496,7 +507,18 @@
        "place": "Kathryn Albertson Park",
        "lat": 43.614321,
        "lng": -116.2247446,
-       "count": 5,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S418706033",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-21",
+       "time": "2026-12-21 09:58",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
        "url": "https://ebird.org/checklist/S418706033",
        "quality": "confirmed"
       },
@@ -520,17 +542,6 @@
        "lng": -116.2247446,
        "count": 1,
        "url": "https://ebird.org/checklist/S418454691",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-13",
-       "time": "2026-12-13 10:24",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S417031507",
        "quality": "confirmed"
       },
       {
@@ -691,6 +702,17 @@
       },
       {
        "source": "ebird",
+       "date": "2026-12-21",
+       "time": "2026-12-21 09:58",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 3,
+       "url": "https://ebird.org/checklist/S418706033",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
        "date": "2026-12-17",
        "time": "2026-12-17 10:04",
        "place": "Home",
@@ -754,17 +776,6 @@
        "lng": -116.157978,
        "count": 1,
        "url": "https://ebird.org/checklist/S417522175",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-11",
-       "time": "2026-12-11 14:59",
-       "place": "Barber Park",
-       "lat": 43.5674381,
-       "lng": -116.1348224,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416536799",
        "quality": "confirmed"
       }
      ],
@@ -934,7 +945,7 @@
        "lat": 43.5427738,
        "lng": -116.0973144,
        "count": 1,
-       "url": "https://ebird.org/checklist/S416759186",
+       "url": "https://ebird.org/checklist/S416736754",
        "quality": "confirmed"
       },
       {
@@ -945,47 +956,13 @@
        "lat": 43.5427738,
        "lng": -116.0973144,
        "count": 1,
-       "url": "https://ebird.org/checklist/S416736754",
+       "url": "https://ebird.org/checklist/S416759186",
        "quality": "confirmed"
       }
      ],
      "code": "sposan",
      "latest": "2026-12-12",
      "first_flagged": "2026-11-28"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Buteo lineatus",
-     "common": "Red-shouldered Hawk",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/185927970/medium.jpg",
-      "attribution": "(c) spinomaly, some rights reserved (CC BY-NC)",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-11",
-       "time": "2026-12-11 08:28",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": null,
-       "url": "https://ebird.org/checklist/S416470628",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "reshaw",
-     "latest": "2026-12-11",
-     "first_flagged": "2026-11-25"
     }
    ]
   }
