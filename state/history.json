@@ -5,23 +5,23 @@
  },
  "birds:mareca penelope": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "birds:cyanocitta cristata": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "birds:sphyrapicus nuchalis": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "birds:dryocopus pileatus": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "birds:haemorhous purpureus": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "birds:buteo lineatus": {
   "first_flagged": "2026-11-25",
@@ -37,7 +37,7 @@
  },
  "birds:strix varia": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "birds:passerina amoena": {
   "first_flagged": "2026-11-25",
@@ -65,7 +65,7 @@
  },
  "birds:haemorhous cassinii": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "birds:passerculus sandwichensis": {
   "first_flagged": "2026-11-25",
@@ -101,7 +101,7 @@
  },
  "birds:actitis macularius": {
   "first_flagged": "2026-11-28",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "birds:junco hyemalis": {
   "first_flagged": "2026-11-29",
@@ -113,7 +113,7 @@
  },
  "birds:pandion haliaetus": {
   "first_flagged": "2026-12-03",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "birds:archilochus alexandri": {
   "first_flagged": "2026-12-03",
@@ -145,7 +145,7 @@
  },
  "birds:sphyrapicus ruber": {
   "first_flagged": "2026-12-09",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "birds:sialia currucoides": {
   "first_flagged": "2026-12-09",
@@ -157,14 +157,22 @@
  },
  "birds:anser caerulescens": {
   "first_flagged": "2026-12-14",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "birds:spatula discors": {
   "first_flagged": "2026-12-19",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "birds:salpinctes obsoletus": {
   "first_flagged": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
+ },
+ "birds:sphyrapicus nuchalis x ruber": {
+  "first_flagged": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ "birds:thryomanes bewickii": {
+  "first_flagged": "2026-12-26",
+  "last_seen": "2026-12-26"
  }
 }
