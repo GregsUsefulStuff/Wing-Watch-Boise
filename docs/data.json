@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-26T10:18:08+00:00",
+ "generated": "2026-12-26T19:28:10+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -27,6 +27,40 @@
    "emoji": "🐦",
    "recent_species_total": 49,
    "items": [
+    {
+     "taxon_id": null,
+     "sci": "Pandion haliaetus",
+     "common": "Osprey",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6903515/medium.jpg",
+      "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-26",
+       "time": "2026-12-26 09:31",
+       "place": "Intermountain Bird Observatory Diane Moore Nature Center",
+       "lat": 43.5427738,
+       "lng": -116.0973144,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419911301",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "osprey",
+     "latest": "2026-12-26",
+     "first_flagged": "2026-12-03"
+    },
     {
      "taxon_id": null,
      "sci": "Sphyrapicus nuchalis x ruber",
@@ -435,17 +469,6 @@
        "lng": -116.2309755,
        "count": 1,
        "url": "https://ebird.org/checklist/S417536474",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 08:24",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416689080",
        "quality": "confirmed"
       }
      ],
@@ -1065,85 +1088,6 @@
      "code": "snogoo",
      "latest": "2026-12-13",
      "first_flagged": "2026-12-14"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Pandion haliaetus",
-     "common": "Osprey",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6903515/medium.jpg",
-      "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 12:35",
-       "place": "6543 North Glenwood Street, Garden City, Idaho, US (43.664, -116.279)",
-       "lat": 43.6636996,
-       "lng": -116.2793763,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416730853",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "osprey",
-     "latest": "2026-12-12",
-     "first_flagged": "2026-12-03"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Actitis macularius",
-     "common": "Spotted Sandpiper",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46532647/medium.jpg",
-      "attribution": "(c) Jason Headley, some rights reserved (CC BY-NC), uploaded by Jason Headley",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 11:54",
-       "place": "Intermountain Bird Observatory Diane Moore Nature Center",
-       "lat": 43.5427738,
-       "lng": -116.0973144,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416736754",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-12",
-       "time": "2026-12-12 11:54",
-       "place": "Intermountain Bird Observatory Diane Moore Nature Center",
-       "lat": 43.5427738,
-       "lng": -116.0973144,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S416759186",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "sposan",
-     "latest": "2026-12-12",
-     "first_flagged": "2026-11-28"
     }
    ]
   }
