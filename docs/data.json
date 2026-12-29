@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-29T11:18:58+00:00",
+ "generated": "2026-12-29T21:51:44+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,7 +25,7 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 55,
+   "recent_species_total": 56,
    "items": [
     {
      "taxon_id": 426096,
@@ -58,6 +58,139 @@
     },
     {
      "taxon_id": null,
+     "sci": "Sphyrapicus ruber",
+     "common": "Red-breasted Sapsucker",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1153/medium.jpg",
+      "attribution": "(c) Doug Greenberg, some rights reserved (CC BY-NC-ND)",
+      "license": "cc-by-nc-nd"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 12:42",
+       "place": "Memorial Park, Boise US-ID (43.6225,-116.1946)",
+       "lat": 43.62255,
+       "lng": -116.194566,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420947977",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 12:33",
+       "place": "902 N Sixth St, Boise US-ID 43.62271, -116.19470",
+       "lat": 43.622713,
+       "lng": -116.194703,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420945592",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 12:26",
+       "place": "900 North 6th Street, Boise, Idaho, US (43.622, -116.194)",
+       "lat": 43.6223198,
+       "lng": -116.1941166,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420948025",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 12:26",
+       "place": "900 North 6th Street, Boise, Idaho, US (43.622, -116.194)",
+       "lat": 43.6223198,
+       "lng": -116.1941166,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420948026",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 12:22",
+       "place": "Memorial Park",
+       "lat": 43.622255,
+       "lng": -116.194629,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420944693",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 12:00",
+       "place": "Memorial Park",
+       "lat": 43.6220472,
+       "lng": -116.1949515,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420980309",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 09:11",
+       "place": "Memorial Park",
+       "lat": 43.621575,
+       "lng": -116.195232,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420893227",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-28",
+       "time": "2026-12-28 12:45",
+       "place": "Memorial Park",
+       "lat": 43.622656,
+       "lng": -116.193251,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420638917",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-28",
+       "time": "2026-12-28 12:45",
+       "place": "Memorial Park",
+       "lat": 43.622656,
+       "lng": -116.193251,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420640880",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-28",
+       "time": "2026-12-28 12:28",
+       "place": "Memorial Park",
+       "lat": 43.62168,
+       "lng": -116.195349,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420693841",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "rebsap",
+     "latest": "2026-12-29",
+     "first_flagged": "2026-12-09"
+    },
+    {
+     "taxon_id": null,
      "sci": "Dryocopus pileatus",
      "common": "Pileated Woodpecker",
      "flags": [
@@ -83,7 +216,7 @@
        "lng": -116.168245,
        "count": 1,
        "url": "https://ebird.org/checklist/S420687886",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -104,7 +237,40 @@
        "lat": 43.6311676,
        "lng": -116.1060905,
        "count": 1,
-       "url": "https://ebird.org/checklist/S420384161",
+       "url": "https://ebird.org/checklist/S420903401",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 09:57",
+       "place": "Five Mile Gulch Trail",
+       "lat": 43.6311676,
+       "lng": -116.1060905,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420903401",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 09:57",
+       "place": "Five Mile Gulch Trail",
+       "lat": 43.6311676,
+       "lng": -116.1060905,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420903401",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 09:57",
+       "place": "Five Mile Gulch Trail",
+       "lat": 43.6311676,
+       "lng": -116.1060905,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420903401",
        "quality": "confirmed"
       },
       {
@@ -142,185 +308,19 @@
       },
       {
        "source": "ebird",
-       "date": "2026-12-25",
-       "time": "2026-12-25 14:03",
-       "place": "Boise River Greenbelt--Bethine Church Section",
-       "lat": 43.58203,
-       "lng": -116.16031,
+       "date": "2026-12-27",
+       "time": "2026-12-27 09:57",
+       "place": "Five Mile Gulch Trail",
+       "lat": 43.6311676,
+       "lng": -116.1060905,
        "count": 1,
-       "url": "https://ebird.org/checklist/S419664960",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-21",
-       "time": "2026-12-21 09:22",
-       "place": "Kristin Armstrong Municipal Park",
-       "lat": 43.6022542,
-       "lng": -116.1838508,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S418669224",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 08:48",
-       "place": "River",
-       "lat": 43.581062,
-       "lng": -116.157978,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417522175",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 08:48",
-       "place": "River",
-       "lat": 43.581062,
-       "lng": -116.157978,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417522175",
+       "url": "https://ebird.org/checklist/S420384161",
        "quality": "confirmed"
       }
      ],
      "code": "pilwoo",
      "latest": "2026-12-28",
      "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Sphyrapicus ruber",
-     "common": "Red-breasted Sapsucker",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1153/medium.jpg",
-      "attribution": "(c) Doug Greenberg, some rights reserved (CC BY-NC-ND)",
-      "license": "cc-by-nc-nd"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-28",
-       "time": "2026-12-28 12:45",
-       "place": "Memorial Park",
-       "lat": 43.622656,
-       "lng": -116.193251,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420638917",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-28",
-       "time": "2026-12-28 12:45",
-       "place": "Memorial Park",
-       "lat": 43.622656,
-       "lng": -116.193251,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420640880",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-28",
-       "time": "2026-12-28 12:28",
-       "place": "Memorial Park",
-       "lat": 43.62168,
-       "lng": -116.195349,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420693841",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-28",
-       "time": "2026-12-28 10:53",
-       "place": "Memorial Park, Boise US-ID 43.62289, -116.19353",
-       "lat": 43.62289,
-       "lng": -116.193525,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420672745",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-28",
-       "time": "2026-12-28 10:53",
-       "place": "Memorial Park, Boise US-ID 43.62289, -116.19353",
-       "lat": 43.62289,
-       "lng": -116.193525,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420672745",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-28",
-       "time": "2026-12-28 10:53",
-       "place": "Memorial Park, Boise US-ID 43.62289, -116.19353",
-       "lat": 43.62289,
-       "lng": -116.193525,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420672745",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-28",
-       "time": "2026-12-28 10:53",
-       "place": "Memorial Park, Boise US-ID 43.62289, -116.19353",
-       "lat": 43.62289,
-       "lng": -116.193525,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420672745",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-28",
-       "time": "2026-12-28 10:53",
-       "place": "Memorial Park, Boise US-ID 43.62289, -116.19353",
-       "lat": 43.62289,
-       "lng": -116.193525,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420672745",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-28",
-       "time": "2026-12-28 10:53",
-       "place": "Memorial Park, Boise US-ID 43.62289, -116.19353",
-       "lat": 43.62289,
-       "lng": -116.193525,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420672745",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-28",
-       "time": "2026-12-28 10:53",
-       "place": "Memorial Park, Boise US-ID 43.62289, -116.19353",
-       "lat": 43.62289,
-       "lng": -116.193525,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420672745",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "rebsap",
-     "latest": "2026-12-28",
-     "first_flagged": "2026-12-09"
     },
     {
      "taxon_id": null,
@@ -383,7 +383,7 @@
        "lng": -116.0973144,
        "count": 1,
        "url": "https://ebird.org/checklist/S420605850",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -394,7 +394,7 @@
        "lng": -116.0973144,
        "count": 1,
        "url": "https://ebird.org/checklist/S420605850",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -405,7 +405,7 @@
        "lng": -116.0973144,
        "count": 1,
        "url": "https://ebird.org/checklist/S420605850",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -416,7 +416,7 @@
        "lng": -116.0973144,
        "count": 1,
        "url": "https://ebird.org/checklist/S420605850",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -427,7 +427,7 @@
        "lng": -116.0973144,
        "count": 1,
        "url": "https://ebird.org/checklist/S420605850",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       }
      ],
      "code": "sposan",
@@ -583,7 +583,7 @@
        "lng": -116.3466768,
        "count": 1,
        "url": "https://ebird.org/checklist/S419976188",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -594,7 +594,7 @@
        "lng": -116.3466768,
        "count": 1,
        "url": "https://ebird.org/checklist/S420017941",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -605,7 +605,7 @@
        "lng": -116.3466768,
        "count": 1,
        "url": "https://ebird.org/checklist/S420423003",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -727,7 +727,7 @@
        "lng": -116.2309755,
        "count": 1,
        "url": "https://ebird.org/checklist/S419951006",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -738,7 +738,7 @@
        "lng": -116.2309755,
        "count": 1,
        "url": "https://ebird.org/checklist/S419988029",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -749,7 +749,7 @@
        "lng": -116.2309755,
        "count": 1,
        "url": "https://ebird.org/checklist/S419996841",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -760,7 +760,7 @@
        "lng": -116.2309755,
        "count": 1,
        "url": "https://ebird.org/checklist/S420003970",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -771,7 +771,7 @@
        "lng": -116.2309755,
        "count": 1,
        "url": "https://ebird.org/checklist/S420004251",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -782,7 +782,7 @@
        "lng": -116.2309755,
        "count": 1,
        "url": "https://ebird.org/checklist/S419686807",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -793,7 +793,7 @@
        "lng": -116.2309755,
        "count": 1,
        "url": "https://ebird.org/checklist/S419686807",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -804,7 +804,7 @@
        "lng": -116.2309755,
        "count": 1,
        "url": "https://ebird.org/checklist/S419686807",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       }
      ],
      "code": "rensap",
@@ -904,7 +904,7 @@
        "lng": -116.2475717,
        "count": 1,
        "url": "https://ebird.org/checklist/S420706856",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       },
       {
        "source": "ebird",
@@ -1095,6 +1095,50 @@
       "license": "cc-by-nc"
      },
      "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 09:57",
+       "place": "Five Mile Gulch Trail",
+       "lat": 43.6311676,
+       "lng": -116.1060905,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S420903401",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 09:57",
+       "place": "Five Mile Gulch Trail",
+       "lat": 43.6311676,
+       "lng": -116.1060905,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S420903401",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 09:57",
+       "place": "Five Mile Gulch Trail",
+       "lat": 43.6311676,
+       "lng": -116.1060905,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S420903401",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 09:57",
+       "place": "Five Mile Gulch Trail",
+       "lat": 43.6311676,
+       "lng": -116.1060905,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S420903401",
+       "quality": "confirmed"
+      },
       {
        "source": "ebird",
        "date": "2026-12-27",
@@ -1430,7 +1474,7 @@
        "lng": -116.25641,
        "count": null,
        "url": "https://ebird.org/checklist/S419711832",
-       "quality": "unreviewed"
+       "quality": "confirmed"
       }
      ],
      "code": "bewwre",
