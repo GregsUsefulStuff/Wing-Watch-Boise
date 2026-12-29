@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-29T00:14:21+00:00",
+ "generated": "2026-12-29T11:18:58+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,7 +25,7 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 53,
+   "recent_species_total": 55,
    "items": [
     {
      "taxon_id": 426096,
@@ -232,12 +232,12 @@
       {
        "source": "ebird",
        "date": "2026-12-28",
-       "time": "2026-12-28 11:17",
-       "place": "Memorial Park, Boise US-ID 43.62307, -116.19316",
-       "lat": 43.623071,
-       "lng": -116.193155,
+       "time": "2026-12-28 12:28",
+       "place": "Memorial Park",
+       "lat": 43.62168,
+       "lng": -116.195349,
        "count": 1,
-       "url": "https://ebird.org/checklist/S420618053",
+       "url": "https://ebird.org/checklist/S420693841",
        "quality": "unreviewed"
       },
       {
@@ -582,17 +582,6 @@
        "lat": 43.6242031,
        "lng": -116.3466768,
        "count": 1,
-       "url": "https://ebird.org/checklist/S420423003",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-26",
-       "time": "2026-12-26 13:59",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
        "url": "https://ebird.org/checklist/S419976188",
        "quality": "unreviewed"
       },
@@ -605,6 +594,17 @@
        "lng": -116.3466768,
        "count": 1,
        "url": "https://ebird.org/checklist/S420017941",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-26",
+       "time": "2026-12-26 13:59",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420423003",
        "quality": "unreviewed"
       },
       {
@@ -898,6 +898,17 @@
       {
        "source": "ebird",
        "date": "2026-12-26",
+       "time": "2026-12-26 15:44",
+       "place": "Hidden Springs Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420706856",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-26",
        "time": "2026-12-26 15:31",
        "place": "Hidden Springs--Path",
        "lat": 43.7220792,
@@ -926,17 +937,6 @@
        "lng": -116.2475717,
        "count": 1,
        "url": "https://ebird.org/checklist/S420008434",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-26",
-       "time": "2026-12-26 14:08",
-       "place": "4768 W Farm Ct, Boise US-ID (43.7228,-116.2473)",
-       "lat": 43.722847,
-       "lng": -116.247317,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419965901",
        "quality": "confirmed"
       }
      ],
