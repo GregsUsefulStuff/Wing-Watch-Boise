@@ -5,23 +5,23 @@
  },
  "birds:mareca penelope": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:cyanocitta cristata": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:sphyrapicus nuchalis": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:dryocopus pileatus": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:haemorhous purpureus": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:buteo lineatus": {
   "first_flagged": "2026-11-25",
@@ -37,7 +37,7 @@
  },
  "birds:strix varia": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:passerina amoena": {
   "first_flagged": "2026-11-25",
@@ -65,7 +65,7 @@
  },
  "birds:haemorhous cassinii": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:passerculus sandwichensis": {
   "first_flagged": "2026-11-25",
@@ -77,7 +77,7 @@
  },
  "birds:picoides arcticus": {
   "first_flagged": "2026-11-25",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:protonotaria citrea": {
   "first_flagged": "2026-11-25",
@@ -89,7 +89,7 @@
  },
  "birds:colaptes auratus": {
   "first_flagged": "2026-11-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:zonotrichia querula": {
   "first_flagged": "2026-11-26",
@@ -101,7 +101,7 @@
  },
  "birds:actitis macularius": {
   "first_flagged": "2026-11-28",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:junco hyemalis": {
   "first_flagged": "2026-11-29",
@@ -113,7 +113,7 @@
  },
  "birds:pandion haliaetus": {
   "first_flagged": "2026-12-03",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:archilochus alexandri": {
   "first_flagged": "2026-12-03",
@@ -145,7 +145,7 @@
  },
  "birds:sphyrapicus ruber": {
   "first_flagged": "2026-12-09",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:sialia currucoides": {
   "first_flagged": "2026-12-09",
@@ -161,22 +161,22 @@
  },
  "birds:spatula discors": {
   "first_flagged": "2026-12-19",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:salpinctes obsoletus": {
   "first_flagged": "2026-12-20",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:sphyrapicus nuchalis x ruber": {
   "first_flagged": "2026-12-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:thryomanes bewickii": {
   "first_flagged": "2026-12-26",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "birds:sphyrapicus ruber × nuchalis": {
   "first_flagged": "2026-12-27",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  }
 }
