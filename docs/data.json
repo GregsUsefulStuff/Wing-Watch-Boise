@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-30T10:56:11+00:00",
+ "generated": "2026-12-30T21:28:25+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,8 +25,41 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 59,
+   "recent_species_total": 60,
    "items": [
+    {
+     "taxon_id": 3017,
+     "sci": "Columba livia",
+     "common": "Rock Pigeon",
+     "flags": [
+      "new"
+     ],
+     "baseline_count": 0,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779573415/medium.jpg",
+      "attribution": "(c) spiderviking, some rights reserved (CC BY-NC)",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-30",
+       "place": "S Meridian Rd, Meridian, ID, US",
+       "lat": 43.5928572537,
+       "lng": -116.3932400026,
+       "url": "https://www.inaturalist.org/observations/422669256",
+       "quality": "needs_id",
+       "obscured": false
+      }
+     ],
+     "unconfirmed": true,
+     "latest": "2026-12-30",
+     "first_flagged": "2026-12-30"
+    },
     {
      "taxon_id": 426096,
      "sci": "Sphyrapicus ruber × nuchalis",
@@ -87,6 +120,61 @@
       },
       {
        "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 15:11",
+       "place": "Hulls Gulch Reserve",
+       "lat": 43.6378792,
+       "lng": -116.1965719,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421059528",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 15:11",
+       "place": "Hulls Gulch Reserve",
+       "lat": 43.6378792,
+       "lng": -116.1965719,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421059528",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 15:11",
+       "place": "Hulls Gulch Reserve",
+       "lat": 43.6378792,
+       "lng": -116.1965719,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421059528",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 15:11",
+       "place": "Hulls Gulch Reserve",
+       "lat": 43.6378792,
+       "lng": -116.1965719,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421059528",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 15:11",
+       "place": "Hulls Gulch Reserve",
+       "lat": 43.6378792,
+       "lng": -116.1965719,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421059528",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
        "date": "2026-12-27",
        "time": "2026-12-27 13:50",
        "place": "Morris Hill Cemetery",
@@ -127,61 +215,6 @@
        "lng": -116.2309755,
        "count": 1,
        "url": "https://ebird.org/checklist/S419988029",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-26",
-       "time": "2026-12-26 11:54",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419996841",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-26",
-       "time": "2026-12-26 11:54",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420003970",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-26",
-       "time": "2026-12-26 11:54",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420004251",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-25",
-       "time": "2026-12-25 13:11",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419686807",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-25",
-       "time": "2026-12-25 13:11",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419686807",
        "quality": "confirmed"
       }
      ],
@@ -782,28 +815,6 @@
        "lng": -116.525241,
        "count": 1,
        "url": "https://ebird.org/checklist/S417701984",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 08:48",
-       "place": "River",
-       "lat": 43.581062,
-       "lng": -116.157978,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417522175",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-16",
-       "time": "2026-12-16 08:48",
-       "place": "River",
-       "lat": 43.581062,
-       "lng": -116.157978,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417522175",
        "quality": "confirmed"
       }
      ],

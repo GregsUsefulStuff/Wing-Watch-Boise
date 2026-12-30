@@ -178,5 +178,9 @@
  "birds:sphyrapicus ruber × nuchalis": {
   "first_flagged": "2026-12-27",
   "last_seen": "2026-12-30"
+ },
+ "birds:columba livia": {
+  "first_flagged": "2026-12-30",
+  "last_seen": "2026-12-30"
  }
 }
