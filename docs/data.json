@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2026-12-31T11:15:44+00:00",
+ "generated": "2026-12-31T21:27:07+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -32,12 +32,14 @@
      "sci": "Columba livia",
      "common": "Rock Pigeon",
      "flags": [
-      "new"
+      "new",
+      "notable"
      ],
      "baseline_count": 0,
      "recent_count": 1,
      "sources": [
-      "inat"
+      "inat",
+      "ebird"
      ],
      "photo": {
       "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779573415/medium.jpg",
@@ -45,6 +47,17 @@
       "license": "cc-by-nc"
      },
      "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-31",
+       "time": "2026-12-31 11:41",
+       "place": "E Richter Dr, Horseshoe Bend US-ID (43.7953,-116.2585)",
+       "lat": 43.795322,
+       "lng": -116.258452,
+       "count": null,
+       "url": "https://ebird.org/checklist/S421561946",
+       "quality": "unreviewed"
+      },
       {
        "source": "inat",
        "date": "2026-12-30",
@@ -56,7 +69,8 @@
        "obscured": false
       }
      ],
-     "latest": "2026-12-30",
+     "code": "rocpig1",
+     "latest": "2026-12-31",
      "first_flagged": "2026-12-30"
     },
     {
@@ -671,12 +685,12 @@
       {
        "source": "ebird",
        "date": "2026-12-26",
-       "time": "2026-12-26 15:31",
+       "time": "2026-12-26 15:30",
        "place": "Hidden Springs--Path",
        "lat": 43.7220792,
        "lng": -116.2475717,
        "count": 1,
-       "url": "https://ebird.org/checklist/S419995009",
+       "url": "https://ebird.org/checklist/S420252214",
        "quality": "confirmed"
       }
      ],
@@ -990,28 +1004,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S417886822",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 13:17",
-       "place": "1477 E Seaside Ct",
-       "lat": 43.5778,
-       "lng": -116.1646,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S417716839",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 11:47",
-       "place": "2405 S Royal Meadows Dr, Nampa US-ID 43.54553, -116.52524",
-       "lat": 43.545532,
-       "lng": -116.525241,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417701984",
-       "quality": "confirmed"
       }
      ],
      "code": "blujay",
@@ -1312,17 +1304,6 @@
        "count": 3,
        "url": "https://ebird.org/checklist/S418706033",
        "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-17",
-       "time": "2026-12-17 10:04",
-       "place": "Home",
-       "lat": 43.7115401,
-       "lng": -116.3180134,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417717696",
-       "quality": "confirmed"
       }
      ],
      "code": "casfin",
