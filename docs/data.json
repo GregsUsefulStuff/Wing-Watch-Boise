@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2027-01-01T11:25:43+00:00",
+ "generated": "2027-01-01T21:43:56+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,7 +25,7 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 59,
+   "recent_species_total": 60,
    "items": [
     {
      "taxon_id": 3017,
@@ -101,6 +101,272 @@
      "unconfirmed": true,
      "latest": "2026-12-26",
      "first_flagged": "2026-12-27"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Sphyrapicus nuchalis",
+     "common": "Red-naped Sapsucker",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26994711/medium.jpeg",
+      "attribution": "(c) guyincognito, some rights reserved (CC BY-NC), uploaded by guyincognito",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 08:48",
+       "place": "Memorial Park, Boise US-ID 43.62289, -116.19353",
+       "lat": 43.62289,
+       "lng": -116.193525,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421831182",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 15:11",
+       "place": "Hulls Gulch Reserve",
+       "lat": 43.6378792,
+       "lng": -116.1965719,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421059528",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 15:11",
+       "place": "Hulls Gulch Reserve",
+       "lat": 43.6378792,
+       "lng": -116.1965719,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421059528",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 15:11",
+       "place": "Hulls Gulch Reserve",
+       "lat": 43.6378792,
+       "lng": -116.1965719,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421059528",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 15:11",
+       "place": "Hulls Gulch Reserve",
+       "lat": 43.6378792,
+       "lng": -116.1965719,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421059528",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 15:11",
+       "place": "Hulls Gulch Reserve",
+       "lat": 43.6378792,
+       "lng": -116.1965719,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421059528",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 15:11",
+       "place": "Hulls Gulch Reserve",
+       "lat": 43.6378792,
+       "lng": -116.1965719,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421059528",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 13:50",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420344118",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 09:46",
+       "place": "Memorial Park 900 North 6th Street, Boise, Idaho, US (43.622, -116.195)",
+       "lat": 43.6219066,
+       "lng": -116.1948709,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420270348",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-26",
+       "time": "2026-12-26 11:54",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419951006",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "rensap",
+     "latest": "2027-01-01",
+     "first_flagged": "2026-11-25"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Sphyrapicus ruber",
+     "common": "Red-breasted Sapsucker",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1153/medium.jpg",
+      "attribution": "(c) Doug Greenberg, some rights reserved (CC BY-NC-ND)",
+      "license": "cc-by-nc-nd"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 08:14",
+       "place": "Memorial Park, Boise",
+       "lat": 43.622004,
+       "lng": -116.194834,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421817182",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 12:42",
+       "place": "Memorial Park, Boise US-ID (43.6225,-116.1946)",
+       "lat": 43.62255,
+       "lng": -116.194566,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420947977",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 12:33",
+       "place": "902 N Sixth St, Boise US-ID 43.62271, -116.19470",
+       "lat": 43.622713,
+       "lng": -116.194703,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420945592",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 12:26",
+       "place": "900 North 6th Street, Boise, Idaho, US (43.622, -116.194)",
+       "lat": 43.6223198,
+       "lng": -116.1941166,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420948025",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 12:26",
+       "place": "900 North 6th Street, Boise, Idaho, US (43.622, -116.194)",
+       "lat": 43.6223198,
+       "lng": -116.1941166,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420948026",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 12:22",
+       "place": "Memorial Park",
+       "lat": 43.622255,
+       "lng": -116.194629,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420944693",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 12:00",
+       "place": "Memorial Park",
+       "lat": 43.6220472,
+       "lng": -116.1949515,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420980309",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 12:00",
+       "place": "Memorial Park",
+       "lat": 43.6220472,
+       "lng": -116.1949515,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420980309",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 12:00",
+       "place": "Memorial Park",
+       "lat": 43.6220472,
+       "lng": -116.1949515,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420980309",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-29",
+       "time": "2026-12-29 09:11",
+       "place": "Memorial Park",
+       "lat": 43.621575,
+       "lng": -116.195232,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S420893227",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "rebsap",
+     "latest": "2027-01-01",
+     "first_flagged": "2026-12-09"
     },
     {
      "taxon_id": null,
@@ -490,272 +756,6 @@
     },
     {
      "taxon_id": null,
-     "sci": "Sphyrapicus nuchalis",
-     "common": "Red-naped Sapsucker",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26994711/medium.jpeg",
-      "attribution": "(c) guyincognito, some rights reserved (CC BY-NC), uploaded by guyincognito",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 15:11",
-       "place": "Hulls Gulch Reserve",
-       "lat": 43.6378792,
-       "lng": -116.1965719,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S421059528",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 15:11",
-       "place": "Hulls Gulch Reserve",
-       "lat": 43.6378792,
-       "lng": -116.1965719,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S421059528",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 15:11",
-       "place": "Hulls Gulch Reserve",
-       "lat": 43.6378792,
-       "lng": -116.1965719,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S421059528",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 15:11",
-       "place": "Hulls Gulch Reserve",
-       "lat": 43.6378792,
-       "lng": -116.1965719,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S421059528",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 15:11",
-       "place": "Hulls Gulch Reserve",
-       "lat": 43.6378792,
-       "lng": -116.1965719,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S421059528",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 15:11",
-       "place": "Hulls Gulch Reserve",
-       "lat": 43.6378792,
-       "lng": -116.1965719,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S421059528",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 13:50",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420344118",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 09:46",
-       "place": "Memorial Park 900 North 6th Street, Boise, Idaho, US (43.622, -116.195)",
-       "lat": 43.6219066,
-       "lng": -116.1948709,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420270348",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-26",
-       "time": "2026-12-26 11:54",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419951006",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-26",
-       "time": "2026-12-26 11:54",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419988029",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "rensap",
-     "latest": "2026-12-29",
-     "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Sphyrapicus ruber",
-     "common": "Red-breasted Sapsucker",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1153/medium.jpg",
-      "attribution": "(c) Doug Greenberg, some rights reserved (CC BY-NC-ND)",
-      "license": "cc-by-nc-nd"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 12:42",
-       "place": "Memorial Park, Boise US-ID (43.6225,-116.1946)",
-       "lat": 43.62255,
-       "lng": -116.194566,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420947977",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 12:33",
-       "place": "902 N Sixth St, Boise US-ID 43.62271, -116.19470",
-       "lat": 43.622713,
-       "lng": -116.194703,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420945592",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 12:26",
-       "place": "900 North 6th Street, Boise, Idaho, US (43.622, -116.194)",
-       "lat": 43.6223198,
-       "lng": -116.1941166,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420948025",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 12:26",
-       "place": "900 North 6th Street, Boise, Idaho, US (43.622, -116.194)",
-       "lat": 43.6223198,
-       "lng": -116.1941166,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420948026",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 12:22",
-       "place": "Memorial Park",
-       "lat": 43.622255,
-       "lng": -116.194629,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420944693",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 12:00",
-       "place": "Memorial Park",
-       "lat": 43.6220472,
-       "lng": -116.1949515,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420980309",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 12:00",
-       "place": "Memorial Park",
-       "lat": 43.6220472,
-       "lng": -116.1949515,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420980309",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 12:00",
-       "place": "Memorial Park",
-       "lat": 43.6220472,
-       "lng": -116.1949515,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420980309",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 09:11",
-       "place": "Memorial Park",
-       "lat": 43.621575,
-       "lng": -116.195232,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420893227",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-28",
-       "time": "2026-12-28 12:45",
-       "place": "Memorial Park",
-       "lat": 43.622656,
-       "lng": -116.193251,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420638917",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "rebsap",
-     "latest": "2026-12-29",
-     "first_flagged": "2026-12-09"
-    },
-    {
-     "taxon_id": null,
      "sci": "Dryocopus pileatus",
      "common": "Pileated Woodpecker",
      "flags": [
@@ -1048,17 +1048,6 @@
        "lng": -116.1646,
        "count": 5,
        "url": "https://ebird.org/checklist/S418904546",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-18",
-       "time": "2026-12-18 11:35",
-       "place": "2600 South Swallowtail Lane, Boise, Idaho, US (43.58, -116.157)",
-       "lat": 43.580323,
-       "lng": -116.1569285,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S417886822",
        "quality": "confirmed"
       }
      ],
