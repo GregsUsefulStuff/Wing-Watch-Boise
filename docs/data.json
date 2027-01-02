@@ -17,7 +17,7 @@
   },
   "radius_km": 32.2
  },
- "generated": "2027-01-01T21:43:56+00:00",
+ "generated": "2027-01-02T10:36:25+00:00",
  "window_days": 14,
  "baseline_years": 5,
  "groups": [
@@ -25,7 +25,7 @@
    "id": "birds",
    "label": "Birds",
    "emoji": "🐦",
-   "recent_species_total": 60,
+   "recent_species_total": 61,
    "items": [
     {
      "taxon_id": 3017,
@@ -104,6 +104,405 @@
     },
     {
      "taxon_id": null,
+     "sci": "Strix varia",
+     "common": "Barred Owl",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359094470/medium.jpg",
+      "attribution": "(c) David Yeager, some rights reserved (CC BY-NC), uploaded by David Yeager",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 16:16",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S422049893",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 16:16",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S422049893",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 15:38",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S422030364",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 15:38",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S422030364",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 15:38",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S422030364",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 15:38",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S422062902",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 15:38",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S422062902",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 15:38",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S422062902",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 13:51",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S422017839",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 12:09",
+       "place": "Hidden Springs--Path",
+       "lat": 43.7220792,
+       "lng": -116.2475717,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421933453",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "brdowl",
+     "latest": "2027-01-01",
+     "first_flagged": "2026-11-25"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Mareca penelope",
+     "common": "Eurasian Wigeon",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476073225/medium.jpg",
+      "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 15:48",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S422042297",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 15:33",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S422025501",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 15:03",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S422004891",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 15:03",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S422004788",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 15:03",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S422006950",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 10:58",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421892708",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 10:45",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421895757",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-30",
+       "time": "2026-12-30 15:27",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421302419",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-30",
+       "time": "2026-12-30 14:13",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421291063",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-30",
+       "time": "2026-12-30 14:13",
+       "place": "Julius M Kleiner Memorial Park",
+       "lat": 43.6242031,
+       "lng": -116.3466768,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421291063",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "eurwig",
+     "latest": "2027-01-01",
+     "first_flagged": "2026-11-25"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Sphyrapicus ruber",
+     "common": "Red-breasted Sapsucker",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1153/medium.jpg",
+      "attribution": "(c) Doug Greenberg, some rights reserved (CC BY-NC-ND)",
+      "license": "cc-by-nc-nd"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 14:45",
+       "place": "Memorial Park",
+       "lat": 43.6221799,
+       "lng": -116.1942809,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S422055035",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 12:24",
+       "place": "Memorial Park 900 North 6th Street, Boise, Idaho, US (43.622, -116.195)",
+       "lat": 43.6219066,
+       "lng": -116.1948709,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421942877",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 12:24",
+       "place": "Memorial Park 900 North 6th Street, Boise, Idaho, US (43.622, -116.195)",
+       "lat": 43.6219066,
+       "lng": -116.1948709,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421942877",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 11:13",
+       "place": "Military Reserve Park",
+       "lat": 43.6202308,
+       "lng": -116.1824879,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421905227",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 11:13",
+       "place": "Military Reserve Park",
+       "lat": 43.6202308,
+       "lng": -116.1824879,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421904575",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 11:13",
+       "place": "Military Reserve Park",
+       "lat": 43.6202308,
+       "lng": -116.1824879,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421904569",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 10:59",
+       "place": "402 Union Street, Boise, Idaho, US (43.623, -116.193)",
+       "lat": 43.6227065,
+       "lng": -116.1930977,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421890958",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 10:39",
+       "place": "Memorial Park, Boise US-ID 43.62188, -116.19523",
+       "lat": 43.621882,
+       "lng": -116.195233,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421893895",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 08:48",
+       "place": "Memorial Park, Boise US-ID 43.62289, -116.19353",
+       "lat": 43.62289,
+       "lng": -116.193525,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421831182",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 08:14",
+       "place": "Memorial Park, Boise",
+       "lat": 43.622004,
+       "lng": -116.194834,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421817182",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "rebsap",
+     "latest": "2027-01-01",
+     "first_flagged": "2026-12-09"
+    },
+    {
+     "taxon_id": null,
      "sci": "Sphyrapicus nuchalis",
      "common": "Red-naped Sapsucker",
      "flags": [
@@ -123,12 +522,34 @@
       {
        "source": "ebird",
        "date": "2027-01-01",
-       "time": "2027-01-01 08:48",
-       "place": "Memorial Park, Boise US-ID 43.62289, -116.19353",
-       "lat": 43.62289,
-       "lng": -116.193525,
+       "time": "2027-01-01 13:34",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
        "count": 1,
-       "url": "https://ebird.org/checklist/S421831182",
+       "url": "https://ebird.org/checklist/S421973609",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 09:44",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421869599",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 09:44",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S422043289",
        "quality": "unreviewed"
       },
       {
@@ -207,28 +628,6 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S420344118",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 09:46",
-       "place": "Memorial Park 900 North 6th Street, Boise, Idaho, US (43.622, -116.195)",
-       "lat": 43.6219066,
-       "lng": -116.1948709,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420270348",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-26",
-       "time": "2026-12-26 11:54",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419951006",
-       "quality": "confirmed"
       }
      ],
      "code": "rensap",
@@ -237,8 +636,68 @@
     },
     {
      "taxon_id": null,
-     "sci": "Sphyrapicus ruber",
-     "common": "Red-breasted Sapsucker",
+     "sci": "Dumetella carolinensis",
+     "common": "Gray Catbird",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": null,
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 12:34",
+       "place": "My House",
+       "lat": 43.5777816,
+       "lng": -116.1687369,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421931877",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "grycat",
+     "latest": "2027-01-01",
+     "first_flagged": "2026-11-25"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Anas platyrhynchos x acuta",
+     "common": "Mallard x Northern Pintail (hybrid)",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": null,
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 12:26",
+       "place": "Wilson Spring Ponds",
+       "lat": 43.534938,
+       "lng": -116.5531469,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421978696",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "x00628",
+     "latest": "2027-01-01",
+     "first_flagged": "2027-01-02"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Picoides arcticus",
+     "common": "Black-backed Woodpecker",
      "flags": [
       "notable"
      ],
@@ -248,125 +707,445 @@
       "ebird"
      ],
      "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1153/medium.jpg",
-      "attribution": "(c) Doug Greenberg, some rights reserved (CC BY-NC-ND)",
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175249050/medium.jpeg",
+      "attribution": "(c) edporopat, some rights reserved (CC BY-NC), uploaded by edporopat",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 11:56",
+       "place": "Boise Ridge Rd (Ada County)",
+       "lat": 43.658614,
+       "lng": -116.07965,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S422096650",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 09:57",
+       "place": "Five Mile Gulch Trail",
+       "lat": 43.6311676,
+       "lng": -116.1060905,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S420384161",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 09:57",
+       "place": "Five Mile Gulch Trail",
+       "lat": 43.6311676,
+       "lng": -116.1060905,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S420384161",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 09:57",
+       "place": "Five Mile Gulch Trail",
+       "lat": 43.6311676,
+       "lng": -116.1060905,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S420384161",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 09:57",
+       "place": "Five Mile Gulch Trail",
+       "lat": 43.6311676,
+       "lng": -116.1060905,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S420384161",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 09:57",
+       "place": "Five Mile Gulch Trail",
+       "lat": 43.6311676,
+       "lng": -116.1060905,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S420903401",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 09:57",
+       "place": "Five Mile Gulch Trail",
+       "lat": 43.6311676,
+       "lng": -116.1060905,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S420903401",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 09:57",
+       "place": "Five Mile Gulch Trail",
+       "lat": 43.6311676,
+       "lng": -116.1060905,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S420903401",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 09:57",
+       "place": "Five Mile Gulch Trail",
+       "lat": 43.6311676,
+       "lng": -116.1060905,
+       "count": 4,
+       "url": "https://ebird.org/checklist/S420903401",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "bkbwoo",
+     "latest": "2027-01-01",
+     "first_flagged": "2026-11-25"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Pinicola enucleator",
+     "common": "Pine Grosbeak",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605372797/medium.jpg",
+      "attribution": "(c) Vasily Kalinichenko, some rights reserved (CC BY-NC), uploaded by Vasily Kalinichenko",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 11:56",
+       "place": "Boise Ridge Rd (Ada County)",
+       "lat": 43.658614,
+       "lng": -116.07965,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S422096650",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "pingro",
+     "latest": "2027-01-01",
+     "first_flagged": "2027-01-02"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Meleagris gallopavo",
+     "common": "Wild Turkey",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31353610/medium.jpg",
+      "attribution": "(c) Matt K, some rights reserved (CC BY-NC), uploaded by Matt K",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 11:50",
+       "place": "Orchard Gulch Trailhead",
+       "lat": 43.6340563,
+       "lng": -116.0842466,
+       "count": 28,
+       "url": "https://ebird.org/checklist/S422093743",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "wiltur",
+     "latest": "2027-01-01",
+     "first_flagged": "2027-01-02"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Colaptes auratus",
+     "common": "Northern Flicker (Yellow-shafted x Red-shafted)",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123812445/medium.jpg",
+      "attribution": "(c) Kala Murphy King, some rights reserved (CC BY-NC-ND), uploaded by Kala Murphy King",
       "license": "cc-by-nc-nd"
      },
      "sightings": [
       {
        "source": "ebird",
        "date": "2027-01-01",
-       "time": "2027-01-01 08:14",
-       "place": "Memorial Park, Boise",
-       "lat": 43.622004,
-       "lng": -116.194834,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S421817182",
+       "time": "2027-01-01 11:48",
+       "place": "My House",
+       "lat": 43.5931525,
+       "lng": -116.248865,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S421918708",
        "quality": "unreviewed"
       },
       {
        "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 12:42",
-       "place": "Memorial Park, Boise US-ID (43.6225,-116.1946)",
-       "lat": 43.62255,
-       "lng": -116.194566,
+       "date": "2026-12-28",
+       "time": "2026-12-28 11:17",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
        "count": 1,
-       "url": "https://ebird.org/checklist/S420947977",
+       "url": "https://ebird.org/checklist/S420646157",
        "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 12:33",
-       "place": "902 N Sixth St, Boise US-ID 43.62271, -116.19470",
-       "lat": 43.622713,
-       "lng": -116.194703,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420945592",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 12:26",
-       "place": "900 North 6th Street, Boise, Idaho, US (43.622, -116.194)",
-       "lat": 43.6223198,
-       "lng": -116.1941166,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420948025",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 12:26",
-       "place": "900 North 6th Street, Boise, Idaho, US (43.622, -116.194)",
-       "lat": 43.6223198,
-       "lng": -116.1941166,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420948026",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 12:22",
-       "place": "Memorial Park",
-       "lat": 43.622255,
-       "lng": -116.194629,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420944693",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 12:00",
-       "place": "Memorial Park",
-       "lat": 43.6220472,
-       "lng": -116.1949515,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420980309",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 12:00",
-       "place": "Memorial Park",
-       "lat": 43.6220472,
-       "lng": -116.1949515,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420980309",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 12:00",
-       "place": "Memorial Park",
-       "lat": 43.6220472,
-       "lng": -116.1949515,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420980309",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 09:11",
-       "place": "Memorial Park",
-       "lat": 43.621575,
-       "lng": -116.195232,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420893227",
-       "quality": "confirmed"
       }
      ],
-     "code": "rebsap",
+     "code": "rxyfli",
      "latest": "2027-01-01",
-     "first_flagged": "2026-12-09"
+     "first_flagged": "2026-11-26"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Haemorhous purpureus",
+     "common": "Purple Finch",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249715786/medium.jpeg",
+      "attribution": "(c) Tom Murray, some rights reserved (CC BY-NC), uploaded by Tom Murray",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 11:21",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421931602",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 11:21",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421931608",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 08:41",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S421874853",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 08:41",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S421874866",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 08:41",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S421905243",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-27",
+       "time": "2026-12-27 11:51",
+       "place": "Kathryn Albertson Park",
+       "lat": 43.614321,
+       "lng": -116.2247446,
+       "count": 2,
+       "url": "https://ebird.org/checklist/S420324891",
+       "quality": "confirmed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-25",
+       "time": "2026-12-25 14:52",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419707560",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-25",
+       "time": "2026-12-25 14:52",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419707560",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-25",
+       "time": "2026-12-25 13:11",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419686807",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-25",
+       "time": "2026-12-25 13:11",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419686807",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "purfin",
+     "latest": "2027-01-01",
+     "first_flagged": "2026-11-25"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Sphyrapicus nuchalis x ruber",
+     "common": "Red-naped x Red-breasted Sapsucker (hybrid)",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": null,
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 09:44",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S421869599",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2027-01-01",
+       "time": "2027-01-01 09:44",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S422043289",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-25",
+       "time": "2026-12-25 14:52",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419707560",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-25",
+       "time": "2026-12-25 14:52",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419707560",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-25",
+       "time": "2026-12-25 14:52",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419707560",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
+       "date": "2026-12-25",
+       "time": "2026-12-25 14:52",
+       "place": "Morris Hill Cemetery",
+       "lat": 43.6085968,
+       "lng": -116.2309755,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S419707560",
+       "quality": "unreviewed"
+      }
+     ],
+     "code": "rnxsap1",
+     "latest": "2027-01-01",
+     "first_flagged": "2026-12-26"
     },
     {
      "taxon_id": null,
@@ -400,272 +1179,6 @@
      ],
      "code": "reshaw",
      "latest": "2026-12-31",
-     "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Strix varia",
-     "common": "Barred Owl",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359094470/medium.jpg",
-      "attribution": "(c) David Yeager, some rights reserved (CC BY-NC), uploaded by David Yeager",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-31",
-       "time": "2026-12-31 14:21",
-       "place": "Hidden Springs--Path",
-       "lat": 43.7220792,
-       "lng": -116.2475717,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S421606443",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 11:52",
-       "place": "Hidden Springs--Path",
-       "lat": 43.7220792,
-       "lng": -116.2475717,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S421010219",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-29",
-       "time": "2026-12-29 11:52",
-       "place": "Hidden Springs--Path",
-       "lat": 43.7220792,
-       "lng": -116.2475717,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S421010219",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 12:37",
-       "place": "Hidden Springs--Path",
-       "lat": 43.7220792,
-       "lng": -116.2475717,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420346196",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 12:37",
-       "place": "Hidden Springs--Path",
-       "lat": 43.7220792,
-       "lng": -116.2475717,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420346196",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 12:37",
-       "place": "Hidden Springs--Path",
-       "lat": 43.7220792,
-       "lng": -116.2475717,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420346196",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 10:00",
-       "place": "Hidden Springs--Path",
-       "lat": 43.7220792,
-       "lng": -116.2475717,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420386752",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-26",
-       "time": "2026-12-26 16:02",
-       "place": "Hidden Springs--Path",
-       "lat": 43.7220792,
-       "lng": -116.2475717,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420007852",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-26",
-       "time": "2026-12-26 15:44",
-       "place": "Hidden Springs--Path",
-       "lat": 43.7220792,
-       "lng": -116.2475717,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419996326",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-26",
-       "time": "2026-12-26 15:44",
-       "place": "Hidden Springs Path",
-       "lat": 43.7220792,
-       "lng": -116.2475717,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420706856",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "brdowl",
-     "latest": "2026-12-31",
-     "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Mareca penelope",
-     "common": "Eurasian Wigeon",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476073225/medium.jpg",
-      "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-30",
-       "time": "2026-12-30 15:27",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S421302419",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-30",
-       "time": "2026-12-30 14:13",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S421291063",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-30",
-       "time": "2026-12-30 14:13",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S421291063",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-30",
-       "time": "2026-12-30 14:13",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S421291063",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-30",
-       "time": "2026-12-30 14:13",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S421291063",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 15:14",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420359881",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-26",
-       "time": "2026-12-26 13:59",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419976188",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-26",
-       "time": "2026-12-26 13:59",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420017941",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-26",
-       "time": "2026-12-26 13:59",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420423003",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-24",
-       "time": "2026-12-24 11:28",
-       "place": "Julius M Kleiner Memorial Park",
-       "lat": 43.6242031,
-       "lng": -116.3466768,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419414118",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "eurwig",
-     "latest": "2026-12-30",
      "first_flagged": "2026-11-25"
     },
     {
@@ -785,6 +1298,17 @@
       },
       {
        "source": "ebird",
+       "date": "2026-12-28",
+       "time": "2026-12-28 13:21",
+       "place": "Boise River Greenbelt--Bethine Church Section",
+       "lat": 43.58203,
+       "lng": -116.16031,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S422071100",
+       "quality": "unreviewed"
+      },
+      {
+       "source": "ebird",
        "date": "2026-12-27",
        "time": "2026-12-27 15:05",
        "place": "Boise Greenbelt Trail, Boise US-ID 43.60213, -116.19211",
@@ -870,56 +1394,11 @@
        "count": 1,
        "url": "https://ebird.org/checklist/S420903401",
        "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 09:57",
-       "place": "Five Mile Gulch Trail",
-       "lat": 43.6311676,
-       "lng": -116.1060905,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420903401",
-       "quality": "confirmed"
       }
      ],
      "code": "pilwoo",
      "latest": "2026-12-28",
      "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Colaptes auratus",
-     "common": "Northern Flicker (Yellow-shafted x Red-shafted)",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123812445/medium.jpg",
-      "attribution": "(c) Kala Murphy King, some rights reserved (CC BY-NC-ND), uploaded by Kala Murphy King",
-      "license": "cc-by-nc-nd"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-28",
-       "time": "2026-12-28 11:17",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S420646157",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "rxyfli",
-     "latest": "2026-12-28",
-     "first_flagged": "2026-11-26"
     },
     {
      "taxon_id": null,
@@ -1052,250 +1531,6 @@
       }
      ],
      "code": "blujay",
-     "latest": "2026-12-27",
-     "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Haemorhous purpureus",
-     "common": "Purple Finch",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249715786/medium.jpeg",
-      "attribution": "(c) Tom Murray, some rights reserved (CC BY-NC), uploaded by Tom Murray",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 11:51",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S420324891",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-25",
-       "time": "2026-12-25 14:52",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419707560",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-25",
-       "time": "2026-12-25 14:52",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419707560",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-25",
-       "time": "2026-12-25 13:11",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419686807",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-25",
-       "time": "2026-12-25 13:11",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419686807",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-25",
-       "time": "2026-12-25 13:11",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419686807",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-22",
-       "time": "2026-12-22 14:09",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S419006925",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-22",
-       "time": "2026-12-22 08:34",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": null,
-       "url": "https://ebird.org/checklist/S418898958",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-21",
-       "time": "2026-12-21 10:30",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 5,
-       "url": "https://ebird.org/checklist/S419109240",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-21",
-       "time": "2026-12-21 09:58",
-       "place": "Kathryn Albertson Park",
-       "lat": 43.614321,
-       "lng": -116.2247446,
-       "count": 2,
-       "url": "https://ebird.org/checklist/S418706033",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "purfin",
-     "latest": "2026-12-27",
-     "first_flagged": "2026-11-25"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Picoides arcticus",
-     "common": "Black-backed Woodpecker",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": {
-      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175249050/medium.jpeg",
-      "attribution": "(c) edporopat, some rights reserved (CC BY-NC), uploaded by edporopat",
-      "license": "cc-by-nc"
-     },
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 09:57",
-       "place": "Five Mile Gulch Trail",
-       "lat": 43.6311676,
-       "lng": -116.1060905,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S420384161",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 09:57",
-       "place": "Five Mile Gulch Trail",
-       "lat": 43.6311676,
-       "lng": -116.1060905,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S420384161",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 09:57",
-       "place": "Five Mile Gulch Trail",
-       "lat": 43.6311676,
-       "lng": -116.1060905,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S420384161",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 09:57",
-       "place": "Five Mile Gulch Trail",
-       "lat": 43.6311676,
-       "lng": -116.1060905,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S420384161",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 09:57",
-       "place": "Five Mile Gulch Trail",
-       "lat": 43.6311676,
-       "lng": -116.1060905,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S420903401",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 09:57",
-       "place": "Five Mile Gulch Trail",
-       "lat": 43.6311676,
-       "lng": -116.1060905,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S420903401",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 09:57",
-       "place": "Five Mile Gulch Trail",
-       "lat": 43.6311676,
-       "lng": -116.1060905,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S420903401",
-       "quality": "confirmed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-27",
-       "time": "2026-12-27 09:57",
-       "place": "Five Mile Gulch Trail",
-       "lat": 43.6311676,
-       "lng": -116.1060905,
-       "count": 4,
-       "url": "https://ebird.org/checklist/S420903401",
-       "quality": "confirmed"
-      }
-     ],
-     "code": "bkbwoo",
      "latest": "2026-12-27",
      "first_flagged": "2026-11-25"
     },
@@ -1487,69 +1722,6 @@
      "code": "osprey",
      "latest": "2026-12-26",
      "first_flagged": "2026-12-03"
-    },
-    {
-     "taxon_id": null,
-     "sci": "Sphyrapicus nuchalis x ruber",
-     "common": "Red-naped x Red-breasted Sapsucker (hybrid)",
-     "flags": [
-      "notable"
-     ],
-     "baseline_count": null,
-     "recent_count": 0,
-     "sources": [
-      "ebird"
-     ],
-     "photo": null,
-     "sightings": [
-      {
-       "source": "ebird",
-       "date": "2026-12-25",
-       "time": "2026-12-25 14:52",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419707560",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-25",
-       "time": "2026-12-25 14:52",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419707560",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-25",
-       "time": "2026-12-25 14:52",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419707560",
-       "quality": "unreviewed"
-      },
-      {
-       "source": "ebird",
-       "date": "2026-12-25",
-       "time": "2026-12-25 14:52",
-       "place": "Morris Hill Cemetery",
-       "lat": 43.6085968,
-       "lng": -116.2309755,
-       "count": 1,
-       "url": "https://ebird.org/checklist/S419707560",
-       "quality": "unreviewed"
-      }
-     ],
-     "code": "rnxsap1",
-     "latest": "2026-12-25",
-     "first_flagged": "2026-12-26"
     },
     {
      "taxon_id": null,
